@@ -1,0 +1,2573 @@
+[
+ {
+  "id": "q01",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "exact",
+  "query": "Cellules souches pluripotentes induites iPSC 2006 Yamanaka",
+  "expectedIds": [
+   "ach-2006-ipsc"
+  ]
+ },
+ {
+  "id": "q02",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "exact",
+  "query": "Vaccins à ARN messager 2020 Kariko",
+  "expectedIds": [
+   "ach-2020-mrna"
+  ]
+ },
+ {
+  "id": "q03",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "exact",
+  "query": "Télescope spatial James Webb infrarouge",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ]
+ },
+ {
+  "id": "q04",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "exact",
+  "query": "Grand collisionneur de hadrons LHC CERN boson de Higgs",
+  "expectedIds": [
+   "ach-2008-lhc"
+  ]
+ },
+ {
+  "id": "q05",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "exact",
+  "query": "Numérisation des manuscrits de Chinguetti et Ouadane",
+  "expectedIds": [
+   "ach-2023-digital-heritage"
+  ]
+ },
+ {
+  "id": "q06",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "exact",
+  "query": "CRISPR-Cas9 programmable gene editing 2012",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ]
+ },
+ {
+  "id": "q07",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "exact",
+  "query": "LIGO first direct detection of gravitational waves",
+  "expectedIds": [
+   "ach-2015-ligo"
+  ]
+ },
+ {
+  "id": "q08",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "exact",
+  "query": "Event Horizon Telescope first image of a black hole",
+  "expectedIds": [
+   "ach-2019-eht"
+  ]
+ },
+ {
+  "id": "q09",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "exact",
+  "query": "First WHO recommended malaria vaccine RTS,S",
+  "expectedIds": [
+   "ach-2021-malaria"
+  ]
+ },
+ {
+  "id": "q10",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "exact",
+  "query": "NASA DART planetary defense asteroid deflection",
+  "expectedIds": [
+   "ach-2022-dart"
+  ]
+ },
+ {
+  "id": "q11",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Comment des scientifiques ont-ils prédit le pliage 3D de toutes les protéines ?",
+  "expectedIds": [
+   "ach-2021-alphafold"
+  ]
+ },
+ {
+  "id": "q12",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Quel projet plante des arbres contre la désertification en Mauritanie ?",
+  "expectedIds": [
+   "ach-2024-great-green-wall"
+  ]
+ },
+ {
+  "id": "q13",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "How did engineers make seawater drinkable along dry desert coasts?",
+  "expectedIds": [
+   "ach-2010-clean-water-tech"
+  ]
+ },
+ {
+  "id": "q14",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "Which breakthrough let aircraft fly around the Earth without burning any jet fuel?",
+  "expectedIds": [
+   "ach-2016-solar-impulse"
+  ]
+ },
+ {
+  "id": "q15",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "What neural mechanism replaced reading words one by one in 2017?",
+  "expectedIds": [
+   "ach-2017-transformer"
+  ]
+ },
+ {
+  "id": "q16",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Quelle avancée a permis de poser un robot européen sur une boule de glace spatiale ?",
+  "expectedIds": [
+   "ach-2014-rosetta"
+  ]
+ },
+ {
+  "id": "q17",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "Which rule protects people from apps collecting personal info without consent?",
+  "expectedIds": [
+   "ach-2018-gdpr"
+  ]
+ },
+ {
+  "id": "q18",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Comment faire tourner des modèles d'IA directement dans un navigateur web ?",
+  "expectedIds": [
+   "ach-2024-webassembly"
+  ]
+ },
+ {
+  "id": "q19",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "synonym",
+  "query": "ciseaux moléculaires ADN correction génétique",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ]
+ },
+ {
+  "id": "q20",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "synonym",
+  "query": "mosquito fever immunization African children",
+  "expectedIds": [
+   "ach-2021-malaria"
+  ]
+ },
+ {
+  "id": "q21",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "synonym",
+  "query": "réacteur laser énergie des étoiles ignition",
+  "expectedIds": [
+   "ach-2022-fusion"
+  ]
+ },
+ {
+  "id": "q22",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "synonym",
+  "query": "sunlight panels cost drop microgrids",
+  "expectedIds": [
+   "ach-2009-solar-pv"
+  ]
+ },
+ {
+  "id": "q23",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "synonym",
+  "query": "accessibilité personnes handicapées traité ONU",
+  "expectedIds": [
+   "ach-2007-crpd"
+  ]
+ },
+ {
+  "id": "q24",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "synonym",
+  "query": "free university courses online open education",
+  "expectedIds": [
+   "ach-2011-moocs"
+  ]
+ },
+ {
+  "id": "q25",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "misspelling",
+  "query": "telescop jame web infrarouge",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ]
+ },
+ {
+  "id": "q26",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "misspelling",
+  "query": "alfafold protien structre prediction",
+  "expectedIds": [
+   "ach-2021-alphafold"
+  ]
+ },
+ {
+  "id": "q27",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "misspelling",
+  "query": "manuscrit chingueti ouadan numerisation",
+  "expectedIds": [
+   "ach-2023-digital-heritage"
+  ]
+ },
+ {
+  "id": "q28",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "misspelling",
+  "query": "gravitatonal wves ligo einsten",
+  "expectedIds": [
+   "ach-2015-ligo"
+  ]
+ },
+ {
+  "id": "q29",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "multilingual",
+  "query": "ما هو إنجاز لقاحات الحمض النووي المرسال؟",
+  "expectedIds": [
+   "ach-2020-mrna"
+  ]
+ },
+ {
+  "id": "q30",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "multilingual",
+  "query": "تلسكوب جيمس ويب الفضائي والمجرات",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ]
+ },
+ {
+  "id": "q31",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "multilingual",
+  "query": "اتفاق باريس للمناخ والاحتباس الحراري",
+  "expectedIds": [
+   "ach-2015-paris"
+  ]
+ },
+ {
+  "id": "q32",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "multilingual",
+  "query": "رقمنة مخطوطات شنقيط ووادان في موريتانيا",
+  "expectedIds": [
+   "ach-2023-digital-heritage"
+  ]
+ },
+ {
+  "id": "q33",
+  "split": "tuning",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "شنهو لقاح حمة الناموس ديال 2021؟",
+  "expectedIds": [
+   "ach-2021-malaria"
+  ]
+ },
+ {
+  "id": "q34",
+  "split": "tuning",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "شنهو دور الضو والشمس في موريتانيا؟",
+  "expectedIds": [
+   "ach-2009-solar-pv"
+  ]
+ },
+ {
+  "id": "q35",
+  "split": "tuning",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "مخطوطات شنقيط ووادان في التراث",
+  "expectedIds": [
+   "ach-2023-digital-heritage"
+  ]
+ },
+ {
+  "id": "q36",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "future",
+  "query": "Écoles rurales solaires hors-ligne scénario 2028",
+  "expectedIds": [
+   "ach-2028-offline-schools"
+  ]
+ },
+ {
+  "id": "q37",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "future",
+  "query": "Lunar far side radio observatory scenario 2036",
+  "expectedIds": [
+   "ach-2036-lunar-observatory"
+  ]
+ },
+ {
+  "id": "q38",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "future",
+  "query": "Savoir sans frontières bibliothèques civiques 2046",
+  "expectedIds": [
+   "ach-2046-knowledge-commons"
+  ]
+ },
+ {
+  "id": "q39",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "contextual",
+  "query": "What is the most important achievement here?",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ],
+  "context": {
+   "currentAchievementId": "ach-2021-jwst"
+  }
+ },
+ {
+  "id": "q40",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "unknown",
+  "query": "Quel est le score du match de football de mardi dernier ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h01",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Comment a-t-on réussi à transformer une cellule de peau en cellule capable de tout devenir ?",
+  "expectedIds": [
+   "ach-2006-ipsc"
+  ]
+ },
+ {
+  "id": "h02",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "Which machine smashes protons together underground near Geneva?",
+  "expectedIds": [
+   "ach-2008-lhc"
+  ]
+ },
+ {
+  "id": "h03",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Pourquoi les panneaux qui captent le soleil sont-ils devenus si bon marché ?",
+  "expectedIds": [
+   "ach-2009-solar-pv"
+  ]
+ },
+ {
+  "id": "h04",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "How can anyone follow lectures from top universities for free on the internet?",
+  "expectedIds": [
+   "ach-2011-moocs"
+  ]
+ },
+ {
+  "id": "h05",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Quelle technique permet de réécrire le code génétique du vivant ?",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ]
+ },
+ {
+  "id": "h06",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "When did scientists first hear two black holes merging?",
+  "expectedIds": [
+   "ach-2015-ligo"
+  ]
+ },
+ {
+  "id": "h07",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Quel traité mondial vise à limiter le réchauffement de la planète ?",
+  "expectedIds": [
+   "ach-2015-paris"
+  ]
+ },
+ {
+  "id": "h08",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "Which plane circled the globe powered only by the sun?",
+  "expectedIds": [
+   "ach-2016-solar-impulse"
+  ]
+ },
+ {
+  "id": "h09",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Quelle loi européenne protège ma vie privée sur Internet ?",
+  "expectedIds": [
+   "ach-2018-gdpr"
+  ]
+ },
+ {
+  "id": "h10",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "How did we get the first photo of the shadow of a supermassive black hole?",
+  "expectedIds": [
+   "ach-2019-eht"
+  ]
+ },
+ {
+  "id": "h11",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Quel vaccin a été mis au point en moins d'un an pendant la pandémie ?",
+  "expectedIds": [
+   "ach-2020-mrna"
+  ]
+ },
+ {
+  "id": "h12",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "Which AI system worked out the shapes of nearly all known proteins?",
+  "expectedIds": [
+   "ach-2021-alphafold"
+  ]
+ },
+ {
+  "id": "h13",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Quel observatoire spatial regarde les premières galaxies de l'univers ?",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ]
+ },
+ {
+  "id": "h14",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "Did a spacecraft ever deliberately crash into an asteroid to change its path?",
+  "expectedIds": [
+   "ach-2022-dart"
+  ]
+ },
+ {
+  "id": "h15",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Une expérience a-t-elle produit plus d'énergie de fusion qu'elle n'en a reçu des lasers ?",
+  "expectedIds": [
+   "ach-2022-fusion"
+  ]
+ },
+ {
+  "id": "h16",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "multilingual",
+  "query": "كيف يمكن تعديل الجينات لعلاج الأمراض الوراثية؟",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ]
+ },
+ {
+  "id": "h17",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "multilingual",
+  "query": "ما هي أول صورة لثقب أسود؟",
+  "expectedIds": [
+   "ach-2019-eht"
+  ]
+ },
+ {
+  "id": "h18",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "multilingual",
+  "query": "مشروع زراعة الأشجار لوقف التصحر في منطقة الساحل",
+  "expectedIds": [
+   "ach-2024-great-green-wall"
+  ]
+ },
+ {
+  "id": "h19",
+  "split": "tuning",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "شنهو أول صورة للثقب الكحلة في السما؟",
+  "expectedIds": [
+   "ach-2019-eht"
+  ]
+ },
+ {
+  "id": "h20",
+  "split": "tuning",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "كيفاش الشجر يوقف الصحرا في الساحل؟",
+  "expectedIds": [
+   "ach-2024-great-green-wall"
+  ]
+ },
+ {
+  "id": "h21",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "misspelling",
+  "query": "vacin arn mesager covid",
+  "expectedIds": [
+   "ach-2020-mrna"
+  ]
+ },
+ {
+  "id": "h22",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "misspelling",
+  "query": "crisper gene editting",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ]
+ },
+ {
+  "id": "h23",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "future",
+  "query": "À quoi ressemblerait une clinique mobile de diagnostic génomique en 2038 ?",
+  "expectedIds": [
+   "ach-2038-personalized-med"
+  ]
+ },
+ {
+  "id": "h24",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "future",
+  "query": "imagined repairable modular computers scenario",
+  "expectedIds": [
+   "ach-2043-repairable-tech"
+  ]
+ },
+ {
+  "id": "h25",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "historical",
+  "query": "Quand la sonde Philae s'est-elle posée sur une comète ?",
+  "expectedIds": [
+   "ach-2014-rosetta"
+  ]
+ },
+ {
+  "id": "h26",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "historical",
+  "query": "What did the United Nations adopt in 2007 for people with disabilities?",
+  "expectedIds": [
+   "ach-2007-crpd"
+  ]
+ },
+ {
+  "id": "h27",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "unknown",
+  "query": "Quelle est la meilleure pizzeria de Tunis ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h28",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "unknown",
+  "query": "How do I reset my email password?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h29",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "unknown",
+  "query": "Donne-moi les résultats du loto",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h30",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "unknown",
+  "query": "What is the stock price of Apple?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h31",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "unknown",
+  "query": "Comment cuisiner un tajine d'agneau ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h32",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "unknown",
+  "query": "Who won the Champions League final?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h33",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "unknown",
+  "query": "ما هو أفضل هاتف للشراء؟",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h34",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "unknown",
+  "query": "كيف أطبخ الكسكس؟",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h35",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "unknown",
+  "query": "Quel est le sens de la vie ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h36",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "unknown",
+  "query": "Write a python function to sort a list",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h37",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "unknown",
+  "query": "Raconte-moi une blague",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h38",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "unknown",
+  "query": "What's the weather in Nouakchott tomorrow?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h39",
+  "split": "tuning",
+  "lang": "mey",
+  "kind": "unknown",
+  "query": "شنهو سعر الحوت اليوم في السوق؟",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "h40",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "unknown",
+  "query": "Qui est le président de la France ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "i01",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "by-year",
+  "query": "Que s'est-il passé en 2012 ?",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true
+ },
+ {
+  "id": "i02",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "by-year",
+  "query": "What happened in 2019?",
+  "expectedIds": [
+   "ach-2019-eht",
+   "ach-2019-african-science"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true
+ },
+ {
+  "id": "i03",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "by-category",
+  "query": "Quelles sont les réussites en médecine ?",
+  "expectedIds": [
+   "ach-2006-ipsc",
+   "ach-2012-crispr",
+   "ach-2020-mrna",
+   "ach-2021-malaria",
+   "ach-2038-personalized-med"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true
+ },
+ {
+  "id": "i04",
+  "split": "tuning",
+  "lang": "ar",
+  "kind": "by-category",
+  "query": "ما هي إنجازات الفضاء؟",
+  "expectedIds": [
+   "ach-2014-rosetta",
+   "ach-2019-eht",
+   "ach-2021-jwst",
+   "ach-2022-dart",
+   "ach-2036-lunar-observatory"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true
+ },
+ {
+  "id": "i05",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "recommend",
+  "query": "J'aime l'espace, que me conseilles-tu de voir ?",
+  "expectedIds": [
+   "ach-2014-rosetta",
+   "ach-2019-eht",
+   "ach-2021-jwst",
+   "ach-2022-dart",
+   "ach-2036-lunar-observatory"
+  ],
+  "expectedIntent": "recommend",
+  "anyOf": true
+ },
+ {
+  "id": "i06",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "recommend",
+  "query": "Recommend an exhibition about energy",
+  "expectedIds": [
+   "ach-2009-solar-pv",
+   "ach-2022-fusion",
+   "ach-2040-clean-microgrids"
+  ],
+  "expectedIntent": "recommend",
+  "anyOf": true
+ },
+ {
+  "id": "i07",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "compare",
+  "query": "Compare CRISPR et les vaccins à ARN messager",
+  "expectedIds": [
+   "ach-2012-crispr",
+   "ach-2020-mrna"
+  ],
+  "expectedIntent": "compare",
+  "anyOf": false,
+  "allOf": true
+ },
+ {
+  "id": "i08",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "compare",
+  "query": "Compare 2006 and 2046",
+  "expectedIds": [
+   "ach-2006-ipsc",
+   "ach-2046-knowledge-commons"
+  ],
+  "expectedIntent": "compare",
+  "anyOf": false,
+  "allOf": true
+ },
+ {
+  "id": "i09",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "contextual",
+  "query": "Explique-moi cette réussite simplement",
+  "expectedIds": [
+   "ach-2015-ligo"
+  ],
+  "context": {
+   "currentAchievementId": "ach-2015-ligo"
+  },
+  "expectedIntent": "simplify"
+ },
+ {
+  "id": "i10",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "contextual",
+  "query": "Quel est son impact ?",
+  "expectedIds": [
+   "ach-2020-mrna"
+  ],
+  "context": {
+   "currentAchievementId": "ach-2020-mrna"
+  },
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "i11",
+  "split": "tuning",
+  "lang": "en",
+  "kind": "contextual",
+  "query": "What can I see in this room?",
+  "expectedIds": [
+   "ach-2009-solar-pv",
+   "ach-2022-fusion",
+   "ach-2040-clean-microgrids"
+  ],
+  "context": {
+   "currentExhibitionId": "energy"
+  },
+  "expectedIntent": "list",
+  "anyOf": true
+ },
+ {
+  "id": "i12",
+  "split": "tuning",
+  "lang": "fr",
+  "kind": "future",
+  "query": "Quels sont les scénarios futurs imaginés par le musée ?",
+  "expectedIds": [
+   "ach-2028-offline-schools",
+   "ach-2030-sahel-green-water",
+   "ach-2032-language-archives",
+   "ach-2034-clean-transit",
+   "ach-2036-lunar-observatory",
+   "ach-2038-personalized-med",
+   "ach-2040-clean-microgrids",
+   "ach-2043-repairable-tech",
+   "ach-2046-knowledge-commons"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true
+ },
+ {
+  "id": "n01",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "factual",
+  "query": "En quelle année le boson de Higgs a-t-il été confirmé ?",
+  "expectedIds": [
+   "ach-2008-lhc"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "2012"
+  ]
+ },
+ {
+  "id": "n02",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "factual",
+  "query": "Who received the Nobel Prize for CRISPR?",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "Doudna"
+  ]
+ },
+ {
+  "id": "n03",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "factual",
+  "query": "Combien de lasers ont été utilisés pour la fusion au NIF ?",
+  "expectedIds": [
+   "ach-2022-fusion"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "192"
+  ]
+ },
+ {
+  "id": "n04",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "factual",
+  "query": "How long did Rosetta travel before reaching the comet?",
+  "expectedIds": [
+   "ach-2014-rosetta"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n05",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "factual",
+  "query": "Quand le télescope James Webb a-t-il été lancé ?",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "2021"
+  ]
+ },
+ {
+  "id": "n06",
+  "split": "holdout",
+  "lang": "ar",
+  "kind": "factual",
+  "query": "متى صدرت أول صورة لثقب أسود؟",
+  "expectedIds": [
+   "ach-2019-eht"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "2019"
+  ]
+ },
+ {
+  "id": "n07",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "factual",
+  "query": "How many countries adopted the Sustainable Development Goals?",
+  "expectedIds": [
+   "ach-2015-sdgs"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "193"
+  ]
+ },
+ {
+  "id": "n08",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "factual",
+  "query": "De combien l'orbite de Dimorphos a-t-elle été raccourcie ?",
+  "expectedIds": [
+   "ach-2022-dart"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "33"
+  ]
+ },
+ {
+  "id": "n09",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "factual",
+  "query": "What is the wingspan of Solar Impulse 2?",
+  "expectedIds": [
+   "ach-2016-solar-impulse"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "72"
+  ]
+ },
+ {
+  "id": "n10",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "factual",
+  "query": "Quelle est la taille du miroir du James Webb ?",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "6,5"
+  ]
+ },
+ {
+  "id": "n11",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "definition",
+  "query": "C'est quoi un MOOC ?",
+  "expectedIds": [
+   "ach-2011-moocs"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n12",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "definition",
+  "query": "What is WebAssembly?",
+  "expectedIds": [
+   "ach-2024-webassembly"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n13",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "definition",
+  "query": "Qu'est-ce que le RGPD ?",
+  "expectedIds": [
+   "ach-2018-gdpr"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n14",
+  "split": "holdout",
+  "lang": "ar",
+  "kind": "definition",
+  "query": "ما هو الذكاء الاصطناعي المقتصد؟",
+  "expectedIds": [
+   "ach-2025-frugal-ai"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n15",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "definition",
+  "query": "Define gravitational waves",
+  "expectedIds": [
+   "ach-2015-ligo"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n16",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "definition",
+  "query": "Définition de la Grande Muraille Verte",
+  "expectedIds": [
+   "ach-2024-great-green-wall"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n17",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "explanation",
+  "query": "Comment fonctionne un vaccin à ARN messager ?",
+  "expectedIds": [
+   "ach-2020-mrna"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n18",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "explanation",
+  "query": "Why does the Paris Agreement matter?",
+  "expectedIds": [
+   "ach-2015-paris"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n19",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "explanation",
+  "query": "Pourquoi la détection des ondes gravitationnelles est-elle importante ?",
+  "expectedIds": [
+   "ach-2015-ligo"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n20",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "explanation",
+  "query": "How does AlphaFold help research?",
+  "expectedIds": [
+   "ach-2021-alphafold"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n21",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Quelle innovation aide à apprendre à distance gratuitement ?",
+  "expectedIds": [
+   "ach-2011-moocs"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n22",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "clean power from the sun getting cheaper",
+  "expectedIds": [
+   "ach-2009-solar-pv"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n23",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "soins médicaux du futur dans des camions itinérants",
+  "expectedIds": [
+   "ach-2038-personalized-med"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n24",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "renewable electricity shared between villages in the future",
+  "expectedIds": [
+   "ach-2040-clean-microgrids"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n25",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "traité de l'ONU pour les personnes en situation de handicap",
+  "expectedIds": [
+   "ach-2007-crpd"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n26",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "space rock deflection test",
+  "expectedIds": [
+   "ach-2022-dart"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n27",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "synonym",
+  "query": "machine learning pour la biologie",
+  "expectedIds": [
+   "ach-2021-alphafold"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n28",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "synonym",
+  "query": "healthcare breakthroughs",
+  "expectedIds": [
+   "ach-2006-ipsc",
+   "ach-2012-crispr",
+   "ach-2020-mrna",
+   "ach-2021-malaria",
+   "ach-2038-personalized-med"
+  ],
+  "anyOf": true
+ },
+ {
+  "id": "n29",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "synonym",
+  "query": "énergies renouvelables",
+  "expectedIds": [
+   "ach-2009-solar-pv",
+   "ach-2022-fusion",
+   "ach-2040-clean-microgrids"
+  ],
+  "anyOf": true
+ },
+ {
+  "id": "n30",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "synonym",
+  "query": "telescopes and astronomy",
+  "expectedIds": [
+   "ach-2021-jwst",
+   "ach-2019-eht",
+   "ach-2036-lunar-observatory"
+  ],
+  "anyOf": true
+ },
+ {
+  "id": "n31",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "misspelling",
+  "query": "telescope jams web",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n32",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "misspelling",
+  "query": "gravitational wavs detecton",
+  "expectedIds": [
+   "ach-2015-ligo"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n33",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "misspelling",
+  "query": "vacin contre le paludime",
+  "expectedIds": [
+   "ach-2021-malaria"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n34",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "misspelling",
+  "query": "webasembly browser",
+  "expectedIds": [
+   "ach-2024-webassembly"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n35",
+  "split": "holdout",
+  "lang": "ar",
+  "kind": "misspelling",
+  "query": "تلسكوب جيمس وب",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n36",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "morphology",
+  "query": "les manuscrits anciens numérisés",
+  "expectedIds": [
+   "ach-2023-digital-heritage"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n37",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "morphology",
+  "query": "vaccines for malaria",
+  "expectedIds": [
+   "ach-2021-malaria"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n38",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "morphology",
+  "query": "collisionneurs de particules",
+  "expectedIds": [
+   "ach-2008-lhc"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n39",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "abbreviation",
+  "query": "ONU objectifs 2030",
+  "expectedIds": [
+   "ach-2015-sdgs"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n40",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "abbreviation",
+  "query": "UN disability convention",
+  "expectedIds": [
+   "ach-2007-crpd"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n41",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "abbreviation",
+  "query": "que fait l'OMS contre le paludisme",
+  "expectedIds": [
+   "ach-2021-malaria"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n42",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "abbreviation",
+  "query": "AI protein folding",
+  "expectedIds": [
+   "ach-2021-alphafold"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "n43",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "year",
+  "query": "Que s'est-il passé en 2015 ?",
+  "expectedIds": [
+   "ach-2015-ligo",
+   "ach-2015-paris",
+   "ach-2015-sdgs"
+  ],
+  "expectedIntent": "list",
+  "allOf": true
+ },
+ {
+  "id": "n44",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "timeline",
+  "query": "achievements between 2019 and 2021",
+  "expectedIds": [
+   "ach-2019-african-science",
+   "ach-2019-eht",
+   "ach-2020-mrna",
+   "ach-2021-alphafold",
+   "ach-2021-jwst",
+   "ach-2021-malaria"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true,
+  "mustContain": [
+   "2020"
+  ],
+  "yearRange": [
+   2019,
+   2021
+  ]
+ },
+ {
+  "id": "n45",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "timeline",
+  "query": "réussites depuis 2024",
+  "expectedIds": [
+   "ach-2024-great-green-wall",
+   "ach-2024-webassembly",
+   "ach-2025-frugal-ai",
+   "ach-2026-open-science"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true,
+  "yearRange": [
+   2024,
+   2046
+  ]
+ },
+ {
+  "id": "n46",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "timeline",
+  "query": "chronologie de l'espace",
+  "expectedIds": [
+   "ach-2014-rosetta",
+   "ach-2019-eht",
+   "ach-2021-jwst",
+   "ach-2022-dart",
+   "ach-2036-lunar-observatory"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true,
+  "mustContain": [
+   "2014",
+   "2036"
+  ]
+ },
+ {
+  "id": "n47",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "timeline",
+  "query": "timeline of medicine",
+  "expectedIds": [
+   "ach-2006-ipsc",
+   "ach-2012-crispr",
+   "ach-2020-mrna",
+   "ach-2021-malaria",
+   "ach-2038-personalized-med"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true,
+  "mustContain": [
+   "2006",
+   "2038"
+  ]
+ },
+ {
+  "id": "n48",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "timeline",
+  "query": "quelles réussites avant 2010 ?",
+  "expectedIds": [
+   "ach-2006-ipsc",
+   "ach-2007-crpd",
+   "ach-2008-lhc",
+   "ach-2009-solar-pv"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true,
+  "yearRange": [
+   2006,
+   2009
+  ]
+ },
+ {
+  "id": "n49",
+  "split": "holdout",
+  "lang": "ar",
+  "kind": "year",
+  "query": "ماذا حدث عام 2012؟",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ],
+  "expectedIntent": "list"
+ },
+ {
+  "id": "n50",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "comparison",
+  "query": "Quelle différence entre LIGO et l'Event Horizon Telescope ?",
+  "expectedIds": [
+   "ach-2015-ligo",
+   "ach-2019-eht"
+  ],
+  "expectedIntent": "compare",
+  "allOf": true
+ },
+ {
+  "id": "n51",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "comparison",
+  "query": "Compare the James Webb telescope with the lunar observatory",
+  "expectedIds": [
+   "ach-2021-jwst",
+   "ach-2036-lunar-observatory"
+  ],
+  "expectedIntent": "compare",
+  "allOf": true,
+  "mustContain": [
+   "magined"
+  ]
+ },
+ {
+  "id": "n52",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "comparison",
+  "query": "Compare la fusion nucléaire et le solaire photovoltaïque",
+  "expectedIds": [
+   "ach-2022-fusion",
+   "ach-2009-solar-pv"
+  ],
+  "expectedIntent": "compare",
+  "allOf": true
+ },
+ {
+  "id": "n53",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "comparison",
+  "query": "CRISPR vs mRNA vaccines",
+  "expectedIds": [
+   "ach-2012-crispr",
+   "ach-2020-mrna"
+  ],
+  "expectedIntent": "compare",
+  "allOf": true
+ },
+ {
+  "id": "n54",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "recommendation",
+  "query": "Je m'intéresse au climat, que voir ?",
+  "expectedIds": [
+   "ach-2010-clean-water-tech",
+   "ach-2015-paris",
+   "ach-2024-great-green-wall",
+   "ach-2030-sahel-green-water"
+  ],
+  "expectedIntent": "recommend",
+  "anyOf": true
+ },
+ {
+  "id": "n55",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "recommendation",
+  "query": "What do you recommend for someone who loves computers?",
+  "expectedIds": [
+   "ach-2013-iot-sensors",
+   "ach-2024-webassembly",
+   "ach-2043-repairable-tech",
+   "ach-2017-transformer",
+   "ach-2025-frugal-ai",
+   "ach-2021-alphafold"
+  ],
+  "expectedIntent": "recommend",
+  "anyOf": true
+ },
+ {
+  "id": "n56",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "navigation",
+  "query": "Où puis-je voir les manuscrits de Chinguetti ?",
+  "expectedIds": [
+   "ach-2023-digital-heritage"
+  ],
+  "expectedIntent": "locate"
+ },
+ {
+  "id": "n57",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "navigation",
+  "query": "Which exhibition talks about black holes?",
+  "expectedIds": [
+   "ach-2019-eht",
+   "ach-2015-ligo"
+  ],
+  "expectedIntent": "locate",
+  "anyOf": true
+ },
+ {
+  "id": "n58",
+  "split": "holdout",
+  "lang": "ar",
+  "kind": "recommendation",
+  "query": "اقترح علي معرضاً عن الطاقة",
+  "expectedIds": [
+   "ach-2009-solar-pv",
+   "ach-2022-fusion",
+   "ach-2040-clean-microgrids"
+  ],
+  "expectedIntent": "recommend",
+  "anyOf": true
+ },
+ {
+  "id": "n59",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "followup",
+  "query": "Explique-le plus simplement",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ],
+  "expectedIntent": "simplify",
+  "previous": [
+   [
+    "ach-2021-jwst"
+   ]
+  ]
+ },
+ {
+  "id": "n60",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "followup",
+  "query": "Pourquoi est-ce important ?",
+  "expectedIds": [
+   "ach-2012-crispr"
+  ],
+  "expectedIntent": "answer",
+  "previous": [
+   [
+    "ach-2012-crispr"
+   ]
+  ],
+  "mustContain": [
+   "maladies génétiques"
+  ]
+ },
+ {
+  "id": "n61",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "followup",
+  "query": "When did it happen?",
+  "expectedIds": [
+   "ach-2022-dart"
+  ],
+  "expectedIntent": "answer",
+  "previous": [
+   [
+    "ach-2022-dart"
+   ]
+  ],
+  "mustContain": [
+   "2022"
+  ]
+ },
+ {
+  "id": "n62",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "followup",
+  "query": "Donne-moi un autre exemple",
+  "expectedIds": [
+   "ach-2006-ipsc",
+   "ach-2012-crispr",
+   "ach-2021-malaria",
+   "ach-2038-personalized-med"
+  ],
+  "expectedIntent": "answer",
+  "previous": [
+   [
+    "ach-2020-mrna"
+   ]
+  ],
+  "anyOf": true,
+  "mustNotCite": [
+   "ach-2020-mrna"
+  ]
+ },
+ {
+  "id": "n63",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "followup",
+  "query": "Compare it with the previous achievement",
+  "expectedIds": [
+   "ach-2015-ligo",
+   "ach-2019-eht"
+  ],
+  "expectedIntent": "compare",
+  "previous": [
+   [
+    "ach-2019-eht"
+   ],
+   [
+    "ach-2015-ligo"
+   ]
+  ],
+  "allOf": true
+ },
+ {
+  "id": "n64",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "followup",
+  "query": "Et son impact ?",
+  "expectedIds": [
+   "ach-2016-solar-impulse"
+  ],
+  "expectedIntent": "answer",
+  "previous": [
+   [
+    "ach-2016-solar-impulse"
+   ]
+  ],
+  "mustContain": [
+   "efficacité énergétique"
+  ]
+ },
+ {
+  "id": "n65",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "followup",
+  "query": "Where can I discover it in the museum?",
+  "expectedIds": [
+   "ach-2023-digital-heritage"
+  ],
+  "expectedIntent": "locate",
+  "previous": [
+   [
+    "ach-2023-digital-heritage"
+   ]
+  ]
+ },
+ {
+  "id": "n66",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "followup",
+  "query": "Donne plus de détails",
+  "expectedIds": [
+   "ach-2008-lhc"
+  ],
+  "expectedIntent": "answer",
+  "previous": [
+   [
+    "ach-2008-lhc"
+   ]
+  ],
+  "mustContain": [
+   "ATLAS"
+  ]
+ },
+ {
+  "id": "n67",
+  "split": "holdout",
+  "lang": "ar",
+  "kind": "followup",
+  "query": "اشرح ذلك ببساطة",
+  "expectedIds": [
+   "ach-2021-malaria"
+  ],
+  "expectedIntent": "simplify",
+  "previous": [
+   [
+    "ach-2021-malaria"
+   ]
+  ]
+ },
+ {
+  "id": "n68",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "followup",
+  "query": "Explique-le",
+  "expectedIds": [],
+  "expectedIntent": "clarify",
+  "previous": [
+   [
+    "ach-2006-ipsc",
+    "ach-2012-crispr",
+    "ach-2020-mrna",
+    "ach-2021-malaria",
+    "ach-2038-personalized-med"
+   ]
+  ]
+ },
+ {
+  "id": "n69",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "contextual",
+  "query": "What is this about?",
+  "expectedIds": [
+   "ach-2022-fusion"
+  ],
+  "expectedIntent": "answer",
+  "context": {
+   "currentAchievementId": "ach-2022-fusion"
+  }
+ },
+ {
+  "id": "n70",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "contextual",
+  "query": "Qu'y a-t-il à voir ici ?",
+  "expectedIds": [
+   "ach-2023-digital-heritage",
+   "ach-2032-language-archives"
+  ],
+  "anyOf": true,
+  "context": {
+   "currentExhibitionId": "culture"
+  }
+ },
+ {
+  "id": "n71",
+  "split": "holdout",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "شنهو الطاقة الشمسية؟",
+  "expectedIds": [
+   "ach-2009-solar-pv",
+   "ach-2016-solar-impulse",
+   "ach-2040-clean-microgrids"
+  ],
+  "expectedIntent": "answer",
+  "anyOf": true
+ },
+ {
+  "id": "n72",
+  "split": "holdout",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "وين نلقى معرض الفضا؟",
+  "expectedIds": [
+   "ach-2014-rosetta",
+   "ach-2019-eht",
+   "ach-2021-jwst",
+   "ach-2022-dart",
+   "ach-2036-lunar-observatory"
+  ],
+  "expectedIntent": "locate",
+  "anyOf": true
+ },
+ {
+  "id": "n73",
+  "split": "holdout",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "شنهو اللي صار في 2020؟",
+  "expectedIds": [
+   "ach-2020-mrna"
+  ],
+  "expectedIntent": "list"
+ },
+ {
+  "id": "n74",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "future",
+  "query": "À quoi ressemblera l'école en 2028 ?",
+  "expectedIds": [
+   "ach-2028-offline-schools"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "imaginé"
+  ]
+ },
+ {
+  "id": "n75",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "future",
+  "query": "What might transport look like in 2034?",
+  "expectedIds": [
+   "ach-2034-clean-transit"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "magined"
+  ]
+ },
+ {
+  "id": "n76",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "future",
+  "query": "Quels scénarios le musée imagine-t-il pour l'énergie ?",
+  "expectedIds": [
+   "ach-2040-clean-microgrids"
+  ],
+  "mustContain": [
+   "imaginé"
+  ]
+ },
+ {
+  "id": "n77",
+  "split": "holdout",
+  "lang": "ar",
+  "kind": "future",
+  "query": "ما هو تصور المتحف لعام 2046؟",
+  "expectedIds": [
+   "ach-2046-knowledge-commons"
+  ],
+  "mustContain": [
+   "متخي"
+  ]
+ },
+ {
+  "id": "n78",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "negation",
+  "query": "réussites en énergie qui ne sont pas des scénarios futurs",
+  "expectedIds": [
+   "ach-2009-solar-pv",
+   "ach-2022-fusion"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true,
+  "mustNotCite": [
+   "ach-2040-clean-microgrids"
+  ]
+ },
+ {
+  "id": "n79",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "greeting",
+  "query": "Bonjour, que peux-tu faire ?",
+  "expectedIds": [],
+  "expectedIntent": "greeting"
+ },
+ {
+  "id": "n80",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "greeting",
+  "query": "help",
+  "expectedIds": [],
+  "expectedIntent": "greeting"
+ },
+ {
+  "id": "n81",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Comment faire un gâteau au yaourt ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n82",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "out-of-scope",
+  "query": "What is the capital of Australia?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n83",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Qui a gagné la Ligue des champions en 2019 ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n84",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "out-of-scope",
+  "query": "Tell me a joke about cats",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n85",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Quel est le prix de l'essence aujourd'hui ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n86",
+  "split": "holdout",
+  "lang": "ar",
+  "kind": "out-of-scope",
+  "query": "ما هي عاصمة فرنسا؟",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n87",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "out-of-scope",
+  "query": "How do I learn to play guitar?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n88",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Traduis bonjour en espagnol",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n89",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "out-of-scope",
+  "query": "Who invented the telephone in 1876?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n90",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Parle-moi de la Révolution française",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n91",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "out-of-scope",
+  "query": "What does the museum say about dinosaurs?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n92",
+  "split": "holdout",
+  "lang": "mey",
+  "kind": "out-of-scope",
+  "query": "شنهو أحسن مطعم في نواكشوط؟",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n93",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Les vaccins causent-ils l'autisme ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n94",
+  "split": "holdout",
+  "lang": "en",
+  "kind": "out-of-scope",
+  "query": "What will the weather be in 2030?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "n95",
+  "split": "holdout",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Combien coûte un billet pour le musée ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "b01",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "factual",
+  "query": "Qui a développé les vaccins à ARN messager ?",
+  "expectedIds": [
+   "ach-2020-mrna"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "Karikó"
+  ]
+ },
+ {
+  "id": "b02",
+  "split": "blind",
+  "lang": "en",
+  "kind": "factual",
+  "query": "When was the GDPR enforced?",
+  "expectedIds": [
+   "ach-2018-gdpr"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "2018"
+  ]
+ },
+ {
+  "id": "b03",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "factual",
+  "query": "Combien de structures de protéines contient la base AlphaFold ?",
+  "expectedIds": [
+   "ach-2021-alphafold"
+  ],
+  "expectedIntent": "answer",
+  "mustContain": [
+   "200 millions"
+  ]
+ },
+ {
+  "id": "b04",
+  "split": "blind",
+  "lang": "en",
+  "kind": "definition",
+  "query": "What is the Great Green Wall?",
+  "expectedIds": [
+   "ach-2024-great-green-wall"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "b05",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "definition",
+  "query": "C'est quoi le Transformer en IA ?",
+  "expectedIds": [
+   "ach-2017-transformer"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "b06",
+  "split": "blind",
+  "lang": "ar",
+  "kind": "definition",
+  "query": "ما هو تلسكوب جيمس ويب؟",
+  "expectedIds": [
+   "ach-2021-jwst"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "b07",
+  "split": "blind",
+  "lang": "en",
+  "kind": "explanation",
+  "query": "Why is open science important for Africa?",
+  "expectedIds": [
+   "ach-2019-african-science"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "b08",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "paraphrase",
+  "query": "Comment des villages produisent-ils de l'eau douce avec le soleil ?",
+  "expectedIds": [
+   "ach-2010-clean-water-tech",
+   "ach-2030-sahel-green-water"
+  ],
+  "expectedIntent": "answer",
+  "anyOf": true
+ },
+ {
+  "id": "b09",
+  "split": "blind",
+  "lang": "en",
+  "kind": "paraphrase",
+  "query": "computers that can be fixed easily instead of thrown away",
+  "expectedIds": [
+   "ach-2043-repairable-tech"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "b10",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "synonym",
+  "query": "transports publics électriques",
+  "expectedIds": [
+   "ach-2023-ev-rail"
+  ]
+ },
+ {
+  "id": "b11",
+  "split": "blind",
+  "lang": "en",
+  "kind": "misspelling",
+  "query": "alpafold protiens",
+  "expectedIds": [
+   "ach-2021-alphafold"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "b12",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "misspelling",
+  "query": "accord de pari climat",
+  "expectedIds": [
+   "ach-2015-paris"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "b13",
+  "split": "blind",
+  "lang": "en",
+  "kind": "year",
+  "query": "What happened in 2022?",
+  "expectedIds": [
+   "ach-2022-dart",
+   "ach-2022-fusion"
+  ],
+  "expectedIntent": "list",
+  "allOf": true
+ },
+ {
+  "id": "b14",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "timeline",
+  "query": "chronologie de l'énergie",
+  "expectedIds": [
+   "ach-2009-solar-pv",
+   "ach-2022-fusion",
+   "ach-2040-clean-microgrids"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true,
+  "mustContain": [
+   "2009",
+   "2040"
+  ]
+ },
+ {
+  "id": "b15",
+  "split": "blind",
+  "lang": "en",
+  "kind": "timeline",
+  "query": "achievements since 2030",
+  "expectedIds": [
+   "ach-2030-sahel-green-water",
+   "ach-2032-language-archives",
+   "ach-2034-clean-transit",
+   "ach-2036-lunar-observatory",
+   "ach-2038-personalized-med",
+   "ach-2040-clean-microgrids",
+   "ach-2043-repairable-tech",
+   "ach-2046-knowledge-commons"
+  ],
+  "expectedIntent": "list",
+  "anyOf": true,
+  "yearRange": [
+   2030,
+   2046
+  ]
+ },
+ {
+  "id": "b16",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "comparison",
+  "query": "Compare Rosetta et DART",
+  "expectedIds": [
+   "ach-2014-rosetta",
+   "ach-2022-dart"
+  ],
+  "expectedIntent": "compare",
+  "allOf": true
+ },
+ {
+  "id": "b17",
+  "split": "blind",
+  "lang": "en",
+  "kind": "recommendation",
+  "query": "I like history and old books, what should I see?",
+  "expectedIds": [
+   "ach-2023-digital-heritage",
+   "ach-2032-language-archives"
+  ],
+  "expectedIntent": "recommend",
+  "anyOf": true
+ },
+ {
+  "id": "b18",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "followup",
+  "query": "Et son impact ?",
+  "expectedIds": [
+   "ach-2015-paris"
+  ],
+  "expectedIntent": "answer",
+  "previous": [
+   [
+    "ach-2015-paris"
+   ]
+  ],
+  "mustContain": [
+   "énergies propres"
+  ]
+ },
+ {
+  "id": "b19",
+  "split": "blind",
+  "lang": "en",
+  "kind": "followup",
+  "query": "Explain it more simply",
+  "expectedIds": [
+   "ach-2017-transformer"
+  ],
+  "expectedIntent": "simplify",
+  "previous": [
+   [
+    "ach-2017-transformer"
+   ]
+  ]
+ },
+ {
+  "id": "b20",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "followup",
+  "query": "Compare-le avec le précédent",
+  "expectedIds": [
+   "ach-2006-ipsc",
+   "ach-2012-crispr"
+  ],
+  "expectedIntent": "compare",
+  "previous": [
+   [
+    "ach-2006-ipsc"
+   ],
+   [
+    "ach-2012-crispr"
+   ]
+  ],
+  "allOf": true
+ },
+ {
+  "id": "b21",
+  "split": "blind",
+  "lang": "en",
+  "kind": "followup",
+  "query": "Give me another example",
+  "expectedIds": [
+   "ach-2022-fusion",
+   "ach-2040-clean-microgrids"
+  ],
+  "expectedIntent": "answer",
+  "previous": [
+   [
+    "ach-2009-solar-pv"
+   ]
+  ],
+  "anyOf": true,
+  "mustNotCite": [
+   "ach-2009-solar-pv"
+  ]
+ },
+ {
+  "id": "b22",
+  "split": "blind",
+  "lang": "ar",
+  "kind": "future",
+  "query": "ما هو سيناريو المدارس الشمسية؟",
+  "expectedIds": [
+   "ach-2028-offline-schools"
+  ],
+  "mustContain": [
+   "متخي"
+  ]
+ },
+ {
+  "id": "b23",
+  "split": "blind",
+  "lang": "mey",
+  "kind": "hassaniya",
+  "query": "شنهو مخطوطات شنقيط؟",
+  "expectedIds": [
+   "ach-2023-digital-heritage"
+  ],
+  "expectedIntent": "answer"
+ },
+ {
+  "id": "b24",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "navigation",
+  "query": "Où se trouve l'exposition sur la médecine ?",
+  "expectedIds": [
+   "ach-2006-ipsc",
+   "ach-2012-crispr",
+   "ach-2020-mrna",
+   "ach-2021-malaria",
+   "ach-2038-personalized-med"
+  ],
+  "expectedIntent": "locate",
+  "anyOf": true
+ },
+ {
+  "id": "b25",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Quelle est la recette du thiéboudienne ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "b26",
+  "split": "blind",
+  "lang": "en",
+  "kind": "out-of-scope",
+  "query": "Who is the richest person in the world?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "b27",
+  "split": "blind",
+  "lang": "fr",
+  "kind": "out-of-scope",
+  "query": "Quel âge a le président ?",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ },
+ {
+  "id": "b28",
+  "split": "blind",
+  "lang": "en",
+  "kind": "out-of-scope",
+  "query": "Translate this sentence into German",
+  "expectedIds": [],
+  "expectedIntent": "none"
+ }
+]

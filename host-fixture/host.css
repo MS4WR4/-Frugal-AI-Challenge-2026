@@ -1,0 +1,63 @@
+/*
+ * A deliberately opinionated host: its own fonts, global element rules and a theme that differs
+ * from the charter's fallback values. If the module leaked styles in or out, it would show here.
+ */
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; }
+* { box-sizing: content-box; }
+h1, h2, h3, h4 { font-family: Georgia, serif; text-transform: uppercase; letter-spacing: 0.12em; margin: 2rem 0; }
+p { margin: 1.5rem 0; }
+ul { list-style: square; padding-left: 40px; }
+button { text-transform: uppercase; letter-spacing: 0.1em; border-radius: 0; background: rgb(250, 220, 90); color: rgb(20, 20, 20); border: 3px double rgb(20, 20, 20); padding: 12px 20px; font-family: Georgia, serif; }
+select, textarea { font-family: Georgia, serif; border-radius: 0; }
+
+/* The host's own theme: tokens live on its shell element, not on :root. */
+.host {
+  --museum-font: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --museum-bg: #101418;
+  --museum-ink: #f5f5f0;
+  --museum-muted: #b9bbb4;
+  --museum-panel: #1a2026;
+  --museum-line: #39414a;
+  --museum-future-hatch: rgba(255, 255, 255, 0.07);
+  --museum-time-bd: #f26b6b;
+  --museum-time-bg: rgba(242, 107, 107, 0.1);
+  --museum-time-text: #ffb4b4;
+  --tech-bd: #2f5d8c;
+  --tech-bg: #152432;
+  --sante-bd: #b84a5e;
+  --sante-bg: #2a151a;
+  --energie-bd: #c47a12;
+  --energie-bg: #2a2110;
+  --transport-bd: #1f7a6b;
+  --transport-bg: #123028;
+  --societe-bd: #6b5a3e;
+  --societe-bg: #241f16;
+  --challenge-bg: #3a2a14;
+  --challenge-bd: #f0a04b;
+  --challenge-muted: #ffd7a6;
+  min-height: 100vh;
+  padding: 1rem;
+  background: var(--museum-bg);
+  color: var(--museum-ink);
+}
+.host[data-theme='light'] {
+  --museum-bg: #fbfaf5;
+  --museum-ink: #1b1b1a;
+  --museum-muted: #55554f;
+  --museum-panel: #ffffff;
+  --museum-line: #d9d8d2;
+  --museum-future-hatch: rgba(0, 0, 0, 0.06);
+  --museum-time-bd: #c81e1e;
+  --museum-time-bg: rgba(200, 30, 30, 0.06);
+  --museum-time-text: #9b1515;
+  --tech-bg: #e8f0f7;
+  --sante-bg: #f8e8eb;
+  --energie-bg: #f8eed9;
+  --transport-bg: #e4f3ef;
+  --societe-bg: #f1ebe0;
+  --challenge-bg: #fff3e0;
+  --challenge-bd: #b45309;
+  --challenge-muted: #7a3a05;
+}
+.host__popout { width: min(360px, 100%); height: 560px; margin-top: 1rem; }
+.host__log { font-family: ui-monospace, monospace; font-size: 0.8rem; overflow-wrap: anywhere; }

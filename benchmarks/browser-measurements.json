@@ -1,0 +1,10 @@
+{
+  "offlineEcoQuestionsAnswered": 4,
+  "externalRequestsDuringOfflineTest": 0,
+  "semanticInstallSecondsFromLocalServer": 8.1,
+  "smartLastWarmAnswer": "87 ms",
+  "browser": "Chrome 158.0.8127.88 (headless), linux x64",
+  "smartColdStartFromCache": "1923 ms",
+  "semanticPackOnDevice": "149,9 Mo",
+  "storageUsed": "152,8 Mo"
+}

@@ -1,0 +1,131 @@
+{
+ "note": "Eco latency per question over the 215-question benchmark, 3 consecutive runs each on the same machine (Node, 2 vCPU). v1 = engine before the upgrade, v2 = current.",
+ "v1": [
+  {
+   "median": 0.55,
+   "p95": 2.11,
+   "max": 5.51
+  },
+  {
+   "median": 0.52,
+   "p95": 2.18,
+   "max": 6.25
+  },
+  {
+   "median": 0.53,
+   "p95": 2.51,
+   "max": 5.3
+  }
+ ],
+ "v2": [
+  {
+   "median": 0.76,
+   "p95": 3.69,
+   "max": 5.07
+  },
+  {
+   "median": 0.74,
+   "p95": 3.52,
+   "max": 6.02
+  },
+  {
+   "median": 0.85,
+   "p95": 3.89,
+   "max": 7.24
+  }
+ ],
+ "startup": {
+  "note": "Index build time (cold, includes JIT) and heap retained by knowledge index + lexicon + caches after 4 questions; node --expose-gc, 3 runs each.",
+  "v1": {
+   "indexBuildMs": [
+    63.5,
+    76.1,
+    51.4
+   ],
+   "retainedHeapKB": [
+    3274,
+    3302,
+    3277
+   ]
+  },
+  "v2": {
+   "indexBuildMs": [
+    109.2,
+    99.9,
+    113.3
+   ],
+   "retainedHeapKB": [
+    5041,
+    5058,
+    5047
+   ]
+  }
+ },
+ "bundle": {
+  "note": "Production build (vite build), bytes. \"module\" = src/modules/muse-ai bundled and minified alone, without react, minisearch and transformers.",
+  "v1": {
+   "appJs": 497035,
+   "appJsGzip": 160284,
+   "css": 13835,
+   "cssGzip": 3565,
+   "precacheKiB": 501,
+   "ecoEngineMin": 30637,
+   "ecoEngineGzip": 12005,
+   "moduleMin": 111592,
+   "moduleGzip": 37445
+  },
+  "v2": {
+   "appJs": 536801,
+   "appJsGzip": 172157,
+   "css": 26633,
+   "cssGzip": 6172,
+   "precacheKiB": 552.5,
+   "ecoEngineMin": 46952,
+   "ecoEngineGzip": 17656,
+   "moduleMin": 151863,
+   "moduleGzip": 49713,
+   "label": "2.0, \"Living Archive\" interface (superseded)"
+  },
+  "v3_charter": {
+   "label": "Musée de l'Humanité charter interface (superseded by the simplified one)",
+   "appJs": 549587,
+   "appJsGzip": 175372,
+   "css": 25244,
+   "cssGzip": 5732,
+   "precacheKiB": 609.8,
+   "interFontDemoHostOnly": 48256,
+   "ecoEngineMin": 47879,
+   "ecoEngineGzip": 18014,
+   "moduleMin": 164098,
+   "moduleGzip": 52653
+  },
+  "v4_simplified": {
+   "label": "Beginner-first simplified interface (superseded)",
+   "appJs": 549226,
+   "appJsGzip": 174987,
+   "css": 24384,
+   "cssGzip": 5589,
+   "precacheKiB": 608.65,
+   "interFontDemoHostOnly": 48256,
+   "ecoEngineMin": 50766,
+   "ecoEngineGzip": 18830,
+   "moduleMin": 163485,
+   "moduleGzip": 52880,
+   "gzipNote": "gzip -9 of the built files; with default gzip level the JS is 175,683 B. Either way within 0.4 kB of the previous interface: the app size is unchanged in practice."
+  },
+  "v5_interactive": {
+   "label": "Interactive guided redesign, kiosk composition (current)",
+   "appJs": 561340,
+   "appJsGzip": 178200,
+   "css": 34961,
+   "cssGzip": 7318,
+   "precacheKiB": 630.81,
+   "interFontDemoHostOnly": 48256,
+   "ecoEngineMin": 51200,
+   "ecoEngineGzip": 18934,
+   "moduleMin": 175396,
+   "moduleGzip": 55982,
+   "gzipNote": "gzip -9 of the built files"
+  }
+ }
+}

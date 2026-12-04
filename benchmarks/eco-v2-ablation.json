@@ -1,0 +1,194 @@
+[
+ {
+  "config": "full",
+  "tuning": {
+   "top1": "75/77",
+   "recallAt5": "77/77",
+   "mrr": 0.974,
+   "expectedEvidenceInAnswer": null,
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "4/4"
+  },
+  "holdout": {
+   "top1": "72/77",
+   "recallAt5": "76/77",
+   "mrr": 0.931,
+   "expectedEvidenceInAnswer": "20/25",
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "12/12"
+  },
+  "blind": {
+   "top1": "22/24",
+   "recallAt5": "24/24",
+   "mrr": 0.917,
+   "expectedEvidenceInAnswer": "8/8",
+   "outOfScopeDeclined": "4/4",
+   "contextResolution": "4/4"
+  },
+  "latency": {
+   "median": 0.75,
+   "p95": 3.63,
+   "max": 7.4
+  }
+ },
+ {
+  "config": "stemming",
+  "tuning": {
+   "top1": "74/77",
+   "recallAt5": "77/77",
+   "mrr": 0.968,
+   "expectedEvidenceInAnswer": null,
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "4/4"
+  },
+  "holdout": {
+   "top1": "72/77",
+   "recallAt5": "76/77",
+   "mrr": 0.933,
+   "expectedEvidenceInAnswer": "20/25",
+   "outOfScopeDeclined": "14/15",
+   "contextResolution": "12/12"
+  },
+  "blind": {
+   "top1": "22/24",
+   "recallAt5": "24/24",
+   "mrr": 0.917,
+   "expectedEvidenceInAnswer": "8/8",
+   "outOfScopeDeclined": "4/4",
+   "contextResolution": "4/4"
+  },
+  "latency": {
+   "median": 0.91,
+   "p95": 4.15,
+   "max": 6.61
+  }
+ },
+ {
+  "config": "expansion",
+  "tuning": {
+   "top1": "73/77",
+   "recallAt5": "76/77",
+   "mrr": 0.968,
+   "expectedEvidenceInAnswer": null,
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "4/4"
+  },
+  "holdout": {
+   "top1": "68/77",
+   "recallAt5": "76/77",
+   "mrr": 0.948,
+   "expectedEvidenceInAnswer": "19/25",
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "12/12"
+  },
+  "blind": {
+   "top1": "22/24",
+   "recallAt5": "24/24",
+   "mrr": 0.917,
+   "expectedEvidenceInAnswer": "8/8",
+   "outOfScopeDeclined": "4/4",
+   "contextResolution": "4/4"
+  },
+  "latency": {
+   "median": 0.68,
+   "p95": 1.88,
+   "max": 4.02
+  }
+ },
+ {
+  "config": "rerank",
+  "tuning": {
+   "top1": "72/77",
+   "recallAt5": "77/77",
+   "mrr": 0.955,
+   "expectedEvidenceInAnswer": null,
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "4/4"
+  },
+  "holdout": {
+   "top1": "71/77",
+   "recallAt5": "77/77",
+   "mrr": 0.927,
+   "expectedEvidenceInAnswer": "19/25",
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "12/12"
+  },
+  "blind": {
+   "top1": "21/24",
+   "recallAt5": "24/24",
+   "mrr": 0.889,
+   "expectedEvidenceInAnswer": "8/8",
+   "outOfScopeDeclined": "4/4",
+   "contextResolution": "4/4"
+  },
+  "latency": {
+   "median": 0.98,
+   "p95": 4.86,
+   "max": 8.99
+  }
+ },
+ {
+  "config": "passages",
+  "tuning": {
+   "top1": "75/77",
+   "recallAt5": "77/77",
+   "mrr": 0.974,
+   "expectedEvidenceInAnswer": null,
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "4/4"
+  },
+  "holdout": {
+   "top1": "71/77",
+   "recallAt5": "77/77",
+   "mrr": 0.943,
+   "expectedEvidenceInAnswer": "17/25",
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "12/12"
+  },
+  "blind": {
+   "top1": "21/24",
+   "recallAt5": "24/24",
+   "mrr": 0.91,
+   "expectedEvidenceInAnswer": "5/8",
+   "outOfScopeDeclined": "4/4",
+   "contextResolution": "4/4"
+  },
+  "latency": {
+   "median": 0.79,
+   "p95": 3.68,
+   "max": 5.78
+  }
+ },
+ {
+  "config": "stemming,expansion,rerank,passages",
+  "tuning": {
+   "top1": "73/77",
+   "recallAt5": "76/77",
+   "mrr": 0.968,
+   "expectedEvidenceInAnswer": null,
+   "outOfScopeDeclined": "15/15",
+   "contextResolution": "4/4"
+  },
+  "holdout": {
+   "top1": "66/77",
+   "recallAt5": "77/77",
+   "mrr": 0.933,
+   "expectedEvidenceInAnswer": "16/25",
+   "outOfScopeDeclined": "14/15",
+   "contextResolution": "12/12"
+  },
+  "blind": {
+   "top1": "21/24",
+   "recallAt5": "24/24",
+   "mrr": 0.91,
+   "expectedEvidenceInAnswer": "5/8",
+   "outOfScopeDeclined": "4/4",
+   "contextResolution": "4/4"
+  },
+  "latency": {
+   "median": 0.66,
+   "p95": 1.87,
+   "max": 9.28
+  }
+ }
+]

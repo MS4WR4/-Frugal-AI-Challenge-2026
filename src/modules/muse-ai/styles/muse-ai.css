@@ -1,0 +1,1049 @@
+/*
+ * MUSE — scoped stylesheet, following the official graphic charter of the Musée de l'Humanité.
+ *
+ * Tokens: the module reads the museum's own CSS variables (--museum-*, --tech-bd, --challenge-bg…)
+ * from whatever ancestor defines them and falls back to the charter's values. It never writes
+ * to :root, <html> or <body>, applies no global reset, and every class starts with "muse-".
+ *
+ * Conventions:
+ *   separators            1px  --muse-line
+ *   controls (can be used) 1px  --muse-control (the muted ink), pill-shaped
+ *   structure (references, notes, focus) 2–3px, solid = happened, dashed + hatch = imagined
+ *   radii                 14px panels and tiles · 8px guide elements · pill for controls
+ *   elevation             one shadow, floating elements only
+ * No gradient, glow or inset shadow is used; the only repeating pattern is the charter's future hatch.
+ */
+.muse-ai {
+  --muse-bg: var(--museum-bg, #f7f6f2);
+  --muse-ink: var(--museum-ink, #1b1b1a);
+  --muse-muted: var(--museum-muted, #55554f);
+  --muse-panel: var(--museum-panel, #ffffff);
+  --muse-line: var(--museum-line, #d9d8d2);
+  --muse-hatch: var(--museum-future-hatch, rgba(0, 0, 0, 0.06));
+  --muse-time-bd: var(--museum-time-bd, #c81e1e);
+  --muse-time-bg: var(--museum-time-bg, rgba(200, 30, 30, 0.06));
+  --muse-time-text: var(--museum-time-text, #9b1515);
+  --muse-tech-bd: var(--tech-bd, #2f5d8c);
+  --muse-tech-bg: var(--tech-bg, #e8f0f7);
+  --muse-sante-bd: var(--sante-bd, #b84a5e);
+  --muse-sante-bg: var(--sante-bg, #f8e8eb);
+  --muse-energie-bd: var(--energie-bd, #c47a12);
+  --muse-energie-bg: var(--energie-bg, #f8eed9);
+  --muse-transport-bd: var(--transport-bd, #1f7a6b);
+  --muse-transport-bg: var(--transport-bg, #e4f3ef);
+  --muse-societe-bd: var(--societe-bd, #6b5a3e);
+  --muse-societe-bg: var(--societe-bg, #f1ebe0);
+  --muse-challenge-bg: var(--challenge-bg, #fff3e0);
+  --muse-challenge-bd: var(--challenge-bd, #b45309);
+  --muse-challenge-muted: var(--challenge-muted, #7a3a05);
+  --muse-control: var(--muse-muted);
+  --muse-radius: 14px;
+  --muse-radius-guide: 8px;
+  --muse-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+  --muse-font: var(--museum-font, 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Arabic', Tahoma, sans-serif);
+  --muse-size: 1rem;
+
+  box-sizing: border-box;
+  color: var(--muse-ink);
+  font-family: var(--muse-font);
+  font-size: var(--muse-size);
+  font-weight: 400;
+  line-height: 1.55;
+  text-align: start;
+  color-scheme: light;
+}
+/* Dark fallbacks. A host that defines the --museum-* tokens itself always wins over these. */
+.muse-ai[data-scheme='dark'] {
+  --muse-bg: var(--museum-bg, #141413);
+  --muse-ink: var(--museum-ink, #f1f0ea);
+  --muse-muted: var(--museum-muted, #b5b4ac);
+  --muse-panel: var(--museum-panel, #1e1e1c);
+  --muse-line: var(--museum-line, #3a3a37);
+  --muse-hatch: var(--museum-future-hatch, rgba(255, 255, 255, 0.07));
+  --muse-time-bd: var(--museum-time-bd, #f26b6b);
+  --muse-time-bg: var(--museum-time-bg, rgba(242, 107, 107, 0.1));
+  --muse-time-text: var(--museum-time-text, #ffb4b4);
+  --muse-tech-bg: var(--tech-bg, #152432);
+  --muse-sante-bg: var(--sante-bg, #2a151a);
+  --muse-energie-bg: var(--energie-bg, #2a2110);
+  --muse-transport-bg: var(--transport-bg, #123028);
+  --muse-societe-bg: var(--societe-bg, #241f16);
+  --muse-challenge-bg: var(--challenge-bg, #3a2a14);
+  --muse-challenge-bd: var(--challenge-bd, #f0a04b);
+  --muse-challenge-muted: var(--challenge-muted, #ffd7a6);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  .muse-ai[data-scheme='auto'] {
+    --muse-bg: var(--museum-bg, #141413);
+    --muse-ink: var(--museum-ink, #f1f0ea);
+    --muse-muted: var(--museum-muted, #b5b4ac);
+    --muse-panel: var(--museum-panel, #1e1e1c);
+    --muse-line: var(--museum-line, #3a3a37);
+    --muse-hatch: var(--museum-future-hatch, rgba(255, 255, 255, 0.07));
+    --muse-time-bd: var(--museum-time-bd, #f26b6b);
+    --muse-time-bg: var(--museum-time-bg, rgba(242, 107, 107, 0.1));
+    --muse-time-text: var(--museum-time-text, #ffb4b4);
+    --muse-tech-bg: var(--tech-bg, #152432);
+    --muse-sante-bg: var(--sante-bg, #2a151a);
+    --muse-energie-bg: var(--energie-bg, #2a2110);
+    --muse-transport-bg: var(--transport-bg, #123028);
+    --muse-societe-bg: var(--societe-bg, #241f16);
+    --muse-challenge-bg: var(--challenge-bg, #3a2a14);
+    --muse-challenge-bd: var(--challenge-bd, #f0a04b);
+    --muse-challenge-muted: var(--challenge-muted, #ffd7a6);
+    color-scheme: dark;
+  }
+}
+.muse-ai *,
+.muse-ai *::before,
+.muse-ai *::after {
+  box-sizing: border-box;
+}
+.muse-ai[data-text-scale='lg'] { --muse-size: 1.125rem; }
+.muse-ai[data-text-scale='xl'] { --muse-size: 1.3rem; }
+
+/*
+ * Scoped normalisation — not a global reset. Each rule has the specificity of one class, so it
+ * outranks a host's element selectors (`p { margin: 1rem }`, `button { text-transform: uppercase }`)
+ * while every component class below, declared later, still overrides it.
+ */
+.muse-ai :where(button, select, textarea, input) {
+  font: inherit;
+  color: inherit;
+  margin: 0;
+  letter-spacing: normal;
+  text-transform: none;
+  text-shadow: none;
+}
+.muse-ai :where(h2, h3, h4, h5, p, ul, ol, dl, dt, dd, li, summary, label, legend, th, td) {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+  text-shadow: none;
+}
+.muse-ai :where(ul, ol) { list-style: none; }
+.muse-ai :focus-visible {
+  outline: 2px solid var(--muse-ink);
+  outline-offset: 2px;
+}
+.muse-ai :where(a) {
+  color: var(--muse-ink);
+  text-underline-offset: 3px;
+}
+.muse-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.muse-muted { color: var(--muse-muted); }
+.muse-icon { flex: none; }
+/* Only directional icons (send, back, open) are mirrored in right-to-left languages. */
+.muse-ai[dir='rtl'] .muse-icon--dir { transform: scaleX(-1); }
+
+/* ------------------------------------------------------------------ Shell */
+.muse-ai--embedded,
+.muse-ai--floating {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--muse-bg);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius);
+  container: muse-shell / inline-size;
+}
+.muse-ai--embedded { min-height: 24rem; }
+
+/* Guide identity: ink surface, background-coloured letter, 8px radius. */
+.muse-mark {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--muse-bg);
+  background: var(--muse-ink);
+  border-radius: var(--muse-radius-guide);
+}
+.muse-mark--sm { width: 1.5rem; height: 1.5rem; font-size: 0.8rem; border-radius: 6px; }
+
+.muse-header {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 0.6rem 0.7rem 0.9rem;
+  border-block-end: 1px solid var(--muse-line);
+}
+.muse-brand { flex: 1 1 0; min-width: 0; }
+.muse-brand__name { font-size: 1.0625em; font-weight: 600; line-height: 1.25; }
+.muse-header__tools { display: flex; align-items: center; gap: 0.25rem; flex: none; margin-inline-start: auto; }
+
+/* Language: a compact control showing the current code; the native list shows the full names. */
+.muse-lang {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 2.75rem;
+  padding: 0 0.6rem;
+  font-size: 0.875em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.muse-lang:hover { border-color: var(--muse-control); }
+@container muse-shell (max-width: 24rem) {
+  .muse-lang { padding: 0 0.45rem; min-width: 2.75rem; justify-content: center; }
+  .muse-lang .muse-icon { display: none; }
+}
+.muse-lang:focus-within { outline: 2px solid var(--muse-ink); outline-offset: 2px; }
+.muse-lang select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 1rem; }
+
+.muse-offline {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-size: 0.875em;
+  line-height: 1.3;
+  color: var(--muse-muted);
+}
+/* Hollow until offline use has really been verified, then filled. The words say the same. */
+.muse-offline__mark {
+  flex: none;
+  width: 0.55em;
+  height: 0.55em;
+  border: 1.5px solid var(--muse-muted);
+  border-radius: 50%;
+  transform: translateY(-0.05em);
+}
+.muse-offline--verified .muse-offline__mark { background: var(--muse-ink); border-color: var(--muse-ink); }
+
+.muse-banner {
+  margin: 0.6rem 0.9rem 0;
+  padding: 0.5rem 0.7rem;
+  font-size: 0.875em;
+  color: var(--muse-muted);
+  border: 1px dashed var(--muse-control);
+  border-radius: var(--muse-radius-guide);
+}
+.muse-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  container: muse / inline-size;
+}
+
+/* ------------------------------------------------------------------ Controls */
+.muse-iconbtn {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  color: var(--muse-ink);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.muse-iconbtn:hover:not(:disabled) { border-color: var(--muse-control); }
+.muse-iconbtn[aria-pressed='true'],
+.muse-iconbtn--live { color: var(--muse-bg); background: var(--muse-ink); }
+.muse-iconbtn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.muse-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  padding: 0.35rem 1.1rem;
+  font-weight: 500;
+  color: var(--muse-ink);
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-control);
+  border-radius: 999px;
+  cursor: pointer;
+  text-align: start;
+}
+.muse-btn:hover:not(:disabled) { border-color: var(--muse-ink); background: var(--muse-bg); }
+.muse-btn--primary:hover:not(:disabled) { background: var(--muse-ink); text-decoration: underline; text-underline-offset: 3px; }
+.muse-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.muse-btn--primary { color: var(--muse-bg); background: var(--muse-ink); border-color: var(--muse-ink); }
+.muse-btn--quiet { min-height: 2.5rem; padding-inline: 0.6rem; background: transparent; border-color: transparent; }
+.muse-btn--quiet[aria-pressed='true'] { border-color: var(--muse-ink); }
+.muse-btn--back { align-self: flex-start; margin: 0.6rem 0.5rem 0; }
+
+.muse-select {
+  min-height: 2.75rem;
+  padding: 0.3rem 0.9rem;
+  color: var(--muse-ink);
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-control);
+  border-radius: 999px;
+}
+
+.muse-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.95rem;
+  text-align: start;
+  color: var(--muse-ink);
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-control);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.muse-chip:hover:not(:disabled) { border-color: var(--muse-ink); background: var(--muse-bg); }
+.muse-chip:disabled { opacity: 0.5; cursor: progress; }
+.muse-chip--quiet { background: transparent; border-color: transparent; padding-inline: 0.5rem; }
+.muse-chip--quiet:hover:not(:disabled) { border-color: var(--muse-control); background: transparent; }
+.muse-chip--quiet[aria-pressed='true'] { border-color: var(--muse-ink); }
+.muse-chip .muse-icon { align-self: center; }
+
+/* ------------------------------------------------------------------ Conversation */
+.muse-conversation { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.muse-log {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.1rem 0.9rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--muse-line) transparent;
+}
+.muse-log:focus-visible { outline-offset: -2px; }
+
+.muse-welcome { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; align-content: start; justify-items: start; }
+/* An editorial opening: one display line set tight, then one sentence. Size follows the panel. */
+.muse-welcome__title { font-size: clamp(1.75em, 7cqi, 2.375em); font-weight: 600; line-height: 1.08; letter-spacing: -0.028em; }
+.muse-welcome__question { font-size: 1.125em; font-weight: 600; line-height: 1.3; }
+.muse-welcome__text { max-width: 30rem; font-size: 1.0625em; line-height: 1.5; }
+/* Three ways to start: one panel, three large rows (a museum kiosk, not a stack of cards). */
+.muse-actionlist {
+  display: grid;
+  width: 100%;
+  max-width: 34rem;
+  margin-block-start: 0.25rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius);
+  overflow: hidden;
+}
+.muse-actionlist > li + li { border-block-start: 1px solid var(--muse-line); }
+.muse-action {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+  min-height: 4rem;
+  padding: 0.7rem 0.75rem 0.7rem 0.85rem;
+  text-align: start;
+  color: var(--muse-ink);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  transition: background-color 0.12s;
+}
+.muse-action:hover { background: var(--muse-bg); }
+.muse-action:focus-visible { outline-offset: -3px; }
+.muse-action__icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  /* The Guide identity: ink surface, background-coloured sign, 8px. */
+  color: var(--muse-bg);
+  background: var(--muse-ink);
+  border-radius: var(--muse-radius-guide);
+}
+.muse-action__text { flex: 1; min-width: 0; display: grid; gap: 0.05rem; }
+.muse-action__title { font-size: 1.0625em; font-weight: 600; line-height: 1.3; letter-spacing: -0.005em; }
+.muse-action__desc { font-size: 0.875em; line-height: 1.35; color: var(--muse-muted); }
+.muse-action__go { flex: none; color: var(--muse-muted); transition: transform 0.12s; }
+.muse-action:hover .muse-action__go { color: var(--muse-ink); transform: translateX(2px); }
+.muse-ai[dir='rtl'] .muse-action:hover .muse-action__go { transform: translateX(-2px); }
+
+/* A guided step replaces the three rows: one question, real options, a way back. */
+.muse-step { animation: muse-reveal 0.16s ease-out; }
+.muse-welcome__question:focus { outline: none; }
+.muse-step__back { margin-inline-start: -0.6rem; }
+.muse-step__hint { font-size: 0.875em; color: var(--muse-muted); max-width: 30rem; }
+.muse-chiplist { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.muse-chip--dashed { border-style: dashed; }
+.muse-domainlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.5rem; width: 100%; max-width: 34rem; }
+.muse-domainbtn {
+  display: grid;
+  gap: 0.1rem;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.55rem 0.85rem;
+  text-align: start;
+  color: var(--muse-ink);
+  background: var(--muse-domain-bg, var(--muse-panel));
+  border: 1px solid var(--muse-domain-bd, var(--muse-control));
+  border-inline-start-width: 3px;
+  border-radius: var(--muse-radius-guide);
+  cursor: pointer;
+}
+.muse-domainbtn.muse-domain--technologies { --muse-domain-bd: var(--muse-tech-bd); --muse-domain-bg: var(--muse-tech-bg); }
+.muse-domainbtn.muse-domain--sante { --muse-domain-bd: var(--muse-sante-bd); --muse-domain-bg: var(--muse-sante-bg); }
+.muse-domainbtn.muse-domain--energie { --muse-domain-bd: var(--muse-energie-bd); --muse-domain-bg: var(--muse-energie-bg); }
+.muse-domainbtn.muse-domain--transport { --muse-domain-bd: var(--muse-transport-bd); --muse-domain-bg: var(--muse-transport-bg); }
+.muse-domainbtn.muse-domain--societe { --muse-domain-bd: var(--muse-societe-bd); --muse-domain-bg: var(--muse-societe-bg); }
+.muse-domainbtn:hover { border-color: var(--muse-ink); }
+.muse-domainbtn__name { font-weight: 600; }
+.muse-domainbtn__count { font-size: 0.875em; color: var(--muse-muted); }
+.muse-entrylist--panel {
+  padding: 0.2rem 0.8rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius-guide);
+}
+.muse-entrylist--panel > li:last-child .muse-entryrow { border-block-end: 0; }
+@keyframes muse-reveal { from { opacity: 0; transform: translateY(4px); } }
+
+/* Short confirmation after "Voir cet exploit". */
+.muse-navnote {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.4rem 0.9rem 0;
+  font-size: 0.875em;
+  color: var(--muse-muted);
+}
+
+/* Press feedback, shared by every button-like control. */
+.muse-chip,
+.muse-btn,
+.muse-domainbtn,
+.muse-send,
+.muse-iconbtn { transition: transform 0.08s, border-color 0.12s, background-color 0.12s; }
+.muse-chip:active:not(:disabled),
+.muse-btn:active:not(:disabled),
+.muse-domainbtn:active,
+.muse-send:active:not(:disabled),
+.muse-iconbtn:active:not(:disabled) { transform: scale(0.97); }
+.muse-welcome > .muse-entrylist,
+.muse-welcome > .muse-context {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.7rem 0.8rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius-guide);
+}
+.muse-context__label { font-size: 0.875em; color: var(--muse-muted); }
+.muse-context__label strong { font-weight: 600; color: var(--muse-ink); }
+/* During a conversation: one line above the question field. */
+.muse-context--inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 0.8rem;
+  margin: 0.4rem 0.9rem 0;
+  padding: 0.5rem 0.6rem 0.5rem 0.8rem;
+}
+
+.muse-msg { max-width: 100%; overflow-wrap: anywhere; }
+.muse-msg--user {
+  align-self: flex-end;
+  max-width: 85%;
+  padding: 0.55rem 0.95rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius);
+  border-end-end-radius: 4px;
+}
+/* The guide's answers sit directly on the page: hierarchy comes from type and space, not boxes. */
+.muse-msg--assistant { display: grid; gap: 0.8rem; justify-items: start; }
+.muse-msg--assistant > * { max-width: 100%; }
+.muse-msg__from { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-size: 0.875em; }
+.muse-msg--error .muse-msg__text { padding: 0.6rem 0.8rem; border: 2px solid var(--muse-ink); border-radius: var(--muse-radius-guide); }
+.muse-msg__text { white-space: pre-wrap; }
+.muse-outcome {
+  padding: 0.05rem 0.6rem;
+  font-size: 0.9286em;
+  font-weight: 500;
+  color: var(--muse-ink);
+  border: 1px solid var(--muse-control);
+  border-radius: 999px;
+}
+
+/* Structured answer */
+.muse-answer { display: grid; gap: 0.75rem; width: 100%; }
+.muse-lead { font-size: 1.125em; line-height: 1.5; max-width: 38rem; }
+.muse-para { max-width: 40rem; }
+.muse-para__label,
+.muse-group__title { font-size: 0.875em; font-weight: 600; color: var(--muse-muted); margin-block-end: 0.2rem; }
+
+/*
+ * Reference to a museum entry. Domain colours come only from the entry's metadata; unknown
+ * domains stay neutral. Historical: solid edge, filled point. Imagined: dashed edge, hollow
+ * point, hatching — and the status is always written.
+ */
+.muse-ref {
+  --ref-bd: var(--muse-control);
+  --ref-bg: var(--muse-panel);
+  display: grid;
+  grid-template-columns: 0.75rem 2.9rem 1fr;
+  align-items: baseline;
+  gap: 0.55rem;
+  width: 100%;
+  text-align: start;
+}
+.muse-ref--technologies { --ref-bd: var(--muse-tech-bd); --ref-bg: var(--muse-tech-bg); }
+.muse-ref--sante { --ref-bd: var(--muse-sante-bd); --ref-bg: var(--muse-sante-bg); }
+.muse-ref--energie { --ref-bd: var(--muse-energie-bd); --ref-bg: var(--muse-energie-bg); }
+.muse-ref--transport { --ref-bd: var(--muse-transport-bd); --ref-bg: var(--muse-transport-bg); }
+.muse-ref--societe { --ref-bd: var(--muse-societe-bd); --ref-bg: var(--muse-societe-bg); }
+.muse-ref__point {
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 2px solid var(--ref-bd);
+  border-radius: 50%;
+  background: var(--ref-bd);
+  transform: translateY(0.05rem);
+}
+.muse-ref--future-scenario .muse-ref__point { background: var(--muse-bg); }
+.muse-ref__year { font-weight: 600; font-variant-numeric: tabular-nums; }
+.muse-ref__body { display: grid; gap: 0.2rem; min-width: 0; }
+.muse-ref__title { font-weight: 600; line-height: 1.35; }
+.muse-ref__text { color: var(--muse-muted); }
+.muse-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.6rem; font-size: 0.875em; }
+.muse-domain {
+  padding: 0 0.55rem;
+  color: var(--muse-ink);
+  background: var(--ref-bg);
+  border: 1px solid var(--ref-bd);
+  border-radius: 999px;
+}
+.muse-domain:empty { display: none; }
+.muse-statuslabel { color: var(--muse-muted); }
+.muse-ref--heading {
+  padding: 0.65rem 0.8rem;
+  border-inline-start: 3px solid var(--ref-bd);
+  background: var(--muse-panel);
+  border-radius: 0 var(--muse-radius-guide) var(--muse-radius-guide) 0;
+}
+.muse-ai[dir='rtl'] .muse-ref--heading { border-radius: var(--muse-radius-guide) 0 0 var(--muse-radius-guide); }
+.muse-ref--heading .muse-ref__title { font-size: 1.125em; }
+/* In an answer's heading the year leads, set as a numeral: the museum's timeline in type. */
+.muse-ref--heading { grid-template-columns: 0.75rem 1fr; row-gap: 0.1rem; padding: 0.8rem 0.9rem; }
+.muse-ref--heading .muse-ref__year { grid-column: 2; font-size: 1.75em; line-height: 1.05; letter-spacing: -0.03em; }
+.muse-ref--heading .muse-ref__body { grid-column: 2; }
+.muse-ref--heading .muse-ref__point { transform: translateY(-0.2rem); }
+@container muse (max-width: 26rem) {
+  /* Narrow panels: the year sits above the title instead of beside it. */
+  .muse-ref { grid-template-columns: 0.75rem 1fr; row-gap: 0.1rem; }
+  .muse-ref__year,
+  .muse-ref__body { grid-column: 2; }
+  /* ...and comparison labels sit above their text. */
+  .muse-compare__facts { grid-template-columns: 1fr; gap: 0.1rem; }
+  .muse-compare__facts dd { margin-block-end: 0.45rem; }
+}
+.muse-ref--heading.muse-ref--future-scenario {
+  border-inline-start-style: dashed;
+  background: repeating-linear-gradient(135deg, var(--muse-hatch) 0 2px, transparent 2px 8px) var(--ref-bg);
+}
+
+.muse-entrylist { display: grid; width: 100%; }
+.muse-entryrow {
+  display: block;
+  width: 100%;
+  padding: 0.6rem 0.25rem;
+  color: var(--muse-ink);
+  background: transparent;
+  border: 0;
+  border-block-end: 1px solid var(--muse-line);
+  cursor: pointer;
+}
+.muse-entryrow--static { cursor: default; }
+
+/* Achievement card: the reference is the handle; the museum's own description opens under it. */
+.muse-card { border-block-end: 1px solid var(--muse-line); }
+.muse-card > summary.muse-entryrow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  border-block-end: 0;
+  list-style: none;
+  border-radius: 6px;
+}
+.muse-card > summary.muse-entryrow::-webkit-details-marker { display: none; }
+.muse-card > summary.muse-entryrow > .muse-ref { flex: 1; min-width: 0; }
+.muse-card > summary.muse-entryrow::after {
+  content: '';
+  flex: none;
+  width: 0.45em;
+  height: 0.45em;
+  margin: 0.55em 0.35em 0;
+  border-inline-end: 1.5px solid var(--muse-muted);
+  border-block-end: 1.5px solid var(--muse-muted);
+  transform: rotate(45deg);
+  transition: transform 0.15s;
+}
+.muse-card[open] > summary.muse-entryrow::after { transform: translateY(0.25em) rotate(-135deg); }
+.muse-card > summary.muse-entryrow:hover .muse-ref__title { text-decoration: underline; text-underline-offset: 3px; }
+.muse-card__body {
+  display: grid;
+  gap: 0.55rem;
+  padding: 0 0.25rem 0.85rem 1.25rem;
+  animation: muse-reveal 0.16s ease-out;
+}
+.muse-card__text { max-width: 38rem; }
+.muse-card__source { font-size: 0.875em; color: var(--muse-muted); }
+.muse-tl .muse-card { border-block-end: 0; }
+.muse-tl .muse-card__body { padding-inline-start: 1.6rem; }
+button.muse-entryrow:hover:not(:disabled) .muse-ref__title { text-decoration: underline; text-underline-offset: 3px; }
+.muse-entryrow:disabled { cursor: progress; }
+/* Timeline: a line joins the points — solid through what happened, dashed through what is imagined. */
+.muse-tl { position: relative; }
+.muse-tl::before {
+  content: '';
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: calc(0.25rem + 0.35rem - 1px);
+  border-inline-start: 2px solid var(--muse-control);
+}
+.muse-tl--future-scenario::before { border-inline-start-style: dashed; }
+.muse-tl .muse-entryrow { position: relative; border-block-end: 0; }
+.muse-tl .muse-ref__point { position: relative; }
+/* The museum's temporal reference: the only place the red palette is used. */
+.muse-timeref { display: flex; align-items: center; gap: 0.5rem; padding-block: 0.35rem; }
+.muse-timeref::before,
+.muse-timeref::after { content: ''; flex: 1; border-block-start: 2px solid var(--muse-time-bd); }
+.muse-timeref::before { flex: 0 0 1.2rem; }
+.muse-timeref span {
+  padding: 0.05rem 0.6rem;
+  font-size: 0.875em;
+  font-weight: 500;
+  color: var(--muse-time-text);
+  background: var(--muse-time-bg);
+  border: 1px solid var(--muse-time-bd);
+  border-radius: 999px;
+}
+
+/* Comparison: two columns divided by a line; stacked on narrow containers. */
+.muse-compare { display: grid; gap: 0.7rem; width: 100%; }
+.muse-compare__columns { display: grid; gap: 1rem; }
+.muse-compare__col { display: grid; gap: 0.6rem; align-content: start; min-width: 0; }
+.muse-compare__facts { display: grid; grid-template-columns: minmax(4.5rem, auto) 1fr; gap: 0.3rem 0.8rem; }
+.muse-compare__facts dt { color: var(--muse-muted); font-size: 0.875em; padding-block-start: 0.1em; }
+.muse-compare__notes { display: grid; gap: 0.15rem; color: var(--muse-muted); }
+@container muse (min-width: 36rem) {
+  .muse-compare__columns { grid-template-columns: 1fr 1fr; }
+}
+
+.muse-notice {
+  max-width: 40rem;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.9375em;
+  border: 2px solid var(--muse-control);
+  border-radius: var(--muse-radius-guide);
+}
+.muse-notice--info { border-width: 1px; color: var(--muse-muted); }
+.muse-notice--future {
+  border-style: dashed;
+  background: repeating-linear-gradient(135deg, var(--muse-hatch) 0 2px, transparent 2px 8px);
+}
+
+
+.muse-details > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.5rem;
+  padding: 0.1rem 0.3rem;
+  margin-inline-start: -0.3rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  list-style: none;
+}
+.muse-details > summary::-webkit-details-marker { display: none; }
+.muse-details > summary::after {
+  content: '';
+  width: 0.4em;
+  height: 0.4em;
+  border-inline-end: 1.5px solid currentColor;
+  border-block-end: 1.5px solid currentColor;
+  transform: translateY(-0.12em) rotate(45deg);
+  transition: transform 0.15s;
+}
+.muse-details[open] > summary::after { transform: translateY(0.1em) rotate(-135deg); }
+.muse-details--more { width: 100%; }
+.muse-sources { display: grid; border-block-start: 1px solid var(--muse-line); }
+.muse-source { display: grid; gap: 0.1rem; padding: 0.55rem 0; border-block-end: 1px solid var(--muse-line); }
+.muse-source__label { font-weight: 500; }
+.muse-source__meta { font-size: 0.875em; color: var(--muse-muted); }
+.muse-source__link { justify-self: start; padding-block: 0.3rem; }
+
+.muse-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.muse-actions:empty { display: none; }
+.muse-techanswers { display: grid; gap: 0.6rem; }
+.muse-techanswers li { display: grid; gap: 0.1rem; padding-block-end: 0.6rem; border-block-end: 1px solid var(--muse-line); font-size: 0.9375em; }
+.muse-techanswers strong { font-weight: 600; }
+.muse-techanswers__ms { font-weight: 400; font-variant-numeric: tabular-nums; }
+
+.muse-working { display: flex; align-items: center; gap: 0.6rem; color: var(--muse-muted); }
+.muse-working__dots { display: inline-flex; gap: 0.25rem; }
+.muse-working__dots span { width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--muse-ink); animation: muse-wait 1.2s ease-in-out infinite; }
+.muse-working__dots span:nth-child(2) { animation-delay: 0.2s; }
+.muse-working__dots span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes muse-wait { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+
+/* ------------------------------------------------------------------ Composer */
+.muse-consent {
+  margin: 0 0.9rem 0.6rem;
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.6rem;
+  background: var(--muse-panel);
+  border: 2px solid var(--muse-ink);
+  border-radius: var(--muse-radius);
+}
+.muse-panel .muse-consent { margin: 0; }
+.muse-consent h3 { font-weight: 600; }
+.muse-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.muse-voice-status { padding: 0 1rem; font-size: 0.875em; color: var(--muse-muted); }
+.muse-voice-status:empty { display: none; }
+.muse-voice-status--error { color: var(--muse-ink); font-weight: 500; }
+.muse-composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.25rem;
+  margin: 0.6rem 0.9rem calc(0.9rem + env(safe-area-inset-bottom, 0px));
+  padding: 0.25rem 0.3rem 0.25rem 1.1rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-control);
+  border-radius: 1.75rem;
+}
+.muse-ai[dir='rtl'] .muse-composer { padding: 0.25rem 1.1rem 0.25rem 0.3rem; }
+.muse-composer:focus-within { outline: 2px solid var(--muse-ink); outline-offset: 1px; }
+.muse-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.75rem;
+  max-height: 8.25rem;
+  padding: 0.6rem 0;
+  resize: none;
+  line-height: 1.5;
+  /* 16px minimum: stops mobile browsers from zooming the page when the field is focused. */
+  font-size: max(1em, 16px);
+  color: var(--muse-ink);
+  background: transparent;
+  border: 0;
+}
+.muse-input::placeholder { color: var(--muse-muted); opacity: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.muse-input:focus-visible { outline: none; }
+.muse-composer__tools { display: flex; align-items: center; gap: 0.2rem; }
+.muse-send {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  color: var(--muse-bg);
+  background: var(--muse-ink);
+  border: 1px solid var(--muse-ink);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.muse-send:disabled { color: var(--muse-muted); background: transparent; border-color: var(--muse-line); cursor: not-allowed; }
+
+/* ------------------------------------------------------------------ Settings and technical panel */
+.muse-panel {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  padding: 0.6rem 0.9rem 1.1rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--muse-line) transparent;
+}
+.muse-panel__title { font-size: 1.25em; font-weight: 600; }
+.muse-field { display: grid; gap: 0.3rem; justify-items: start; }
+.muse-field label,
+.muse-fieldset legend { font-weight: 500; }
+.muse-field .muse-select { width: min(100%, 22rem); }
+.muse-fieldset { display: grid; gap: 0.5rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.muse-fieldset legend { padding: 0; margin-block-end: 0.4rem; }
+.muse-check { display: flex; align-items: flex-start; gap: 0.7rem; min-height: 2.75rem; padding-block: 0.4rem; cursor: pointer; }
+.muse-check input { flex: none; width: 1.25rem; height: 1.25rem; margin-block-start: 0.15rem; accent-color: var(--muse-ink); }
+.muse-check__desc { display: block; font-size: 0.875em; color: var(--muse-muted); }
+.muse-section { display: grid; gap: 0.5rem; padding-block-start: 1rem; border-block-start: 1px solid var(--muse-line); }
+.muse-section h4 { font-weight: 600; }
+.muse-details--advanced { padding-block-start: 0.6rem; border-block-start: 1px solid var(--muse-line); }
+.muse-details--advanced[open] { display: grid; gap: 1rem; }
+.muse-progress { width: 100%; height: 0.5rem; accent-color: var(--muse-ink); }
+/* Partner challenge identity (amber and copper): used here only, to say what MUSE is. */
+.muse-challenge {
+  justify-self: start;
+  padding: 0.1rem 0.7rem;
+  font-size: 0.875em;
+  font-weight: 500;
+  color: var(--muse-challenge-muted);
+  background: var(--muse-challenge-bg);
+  border: 1px solid var(--muse-challenge-bd);
+  border-radius: 999px;
+}
+.muse-table { width: 100%; border-collapse: collapse; font-size: 0.9375em; }
+.muse-table th,
+.muse-table td { padding: 0.5rem 0.3rem; text-align: start; vertical-align: top; border-block-end: 1px solid var(--muse-line); overflow-wrap: anywhere; }
+.muse-table th { width: 34%; font-weight: 500; color: var(--muse-muted); }
+.muse-kind { width: 5.5rem; font-size: 0.9333em; color: var(--muse-muted); }
+@container muse (max-width: 30rem) {
+  .muse-table tr { display: grid; padding-block: 0.4rem; border-block-end: 1px solid var(--muse-line); }
+  .muse-table th,
+  .muse-table td { width: auto; padding: 0.05rem 0.2rem; border: 0; }
+}
+
+/* ------------------------------------------------------------------ Floating mount */
+/* The host decides the stacking order: `zIndex` prop, or `--muse-z-index` on an ancestor. */
+.muse-floating { position: fixed; inset-block-end: 1rem; inset-inline-end: 1rem; z-index: var(--muse-z-index, 2147483000); }
+.muse-floating--bottom-start { inset-inline-end: auto; inset-inline-start: 1rem; }
+.muse-launcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 3rem;
+  padding: 0.4rem 1rem 0.4rem 0.6rem;
+  font-weight: 600;
+  color: var(--muse-bg);
+  background: var(--muse-ink);
+  border: 1px solid var(--muse-ink);
+  border-radius: var(--muse-radius-guide);
+  box-shadow: var(--muse-shadow);
+  cursor: pointer;
+}
+.muse-ai[dir='rtl'] .muse-launcher { padding: 0.4rem 0.6rem 0.4rem 1rem; }
+.muse-launcher .muse-mark { color: var(--muse-ink); background: var(--muse-bg); }
+.muse-floating__dialog {
+  width: min(26rem, calc(100vw - 2rem));
+  height: min(42rem, calc(var(--muse-viewport-height, 100dvh) - 2rem));
+  border-radius: var(--muse-radius);
+  box-shadow: var(--muse-shadow);
+  animation: muse-open 0.16s ease-out;
+}
+@keyframes muse-open { from { opacity: 0; transform: translateY(8px); } }
+.muse-floating__dialog--closing { animation: muse-close 0.14s ease-in forwards; pointer-events: none; }
+@keyframes muse-close { to { opacity: 0; transform: translateY(8px); } }
+@media (max-width: 30rem) {
+  .muse-floating:has(.muse-floating__dialog) { inset: 0 0 auto 0; }
+  .muse-floating__dialog { width: 100vw; height: var(--muse-viewport-height, 100dvh); }
+  .muse-floating__dialog .muse-ai--floating { border: 0; border-radius: 0; }
+}
+
+
+/* ================================================================== Composition
+   The guide as a museum kiosk rather than a chat window:
+   - an ink welcome plate and three large actions;
+   - the visitor's words in ink, the guide's answers as exhibit labels — one panel per answer,
+     the achievement as its header band, the ways forward as its footer;
+   - a docked composer (speak, write, send) with one status line under it.
+   Everything stays on the charter: stone, ink, panel, 14px panels, 8px Guide elements, pills. */
+
+/* --- Frame: slim bar on top, status plate at the bottom */
+.muse-header { padding: 0.5rem 0.5rem 0.5rem 0.8rem; gap: 0.6rem; }
+.muse-brand__name { font-size: 1em; }
+.muse-status { display: flex; justify-content: center; padding: 0.4rem 0.9rem calc(0.6rem + env(safe-area-inset-bottom, 0px)); }
+.muse-status .muse-offline { align-items: center; font-size: 0.8125em; }
+
+/* --- Welcome plate */
+.muse-welcome { gap: 0.9rem; }
+.muse-hero {
+  display: grid;
+  gap: 0.6rem;
+  width: 100%;
+  padding: clamp(1.15rem, 5.5cqi, 2.25rem);
+  color: var(--muse-bg);
+  background: var(--muse-ink);
+  border-radius: var(--muse-radius);
+}
+.muse-hero .muse-welcome__title { font-size: clamp(2.125em, 10cqi, 3.5em); line-height: 1; letter-spacing: -0.035em; }
+.muse-hero .muse-welcome__text { max-width: 27rem; font-size: 1.0625em; line-height: 1.45; }
+
+/* --- Three actions: rows on a phone, three tiles when the panel is wide */
+.muse-actionlist { max-width: none; margin: 0; gap: 0.6rem; background: transparent; border: 0; border-radius: 0; overflow: visible; }
+.muse-actionlist > li + li { border-block-start: 0; }
+.muse-action {
+  height: 100%;
+  min-height: 4.5rem;
+  padding: 0.8rem 0.85rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius);
+  transition: border-color 0.12s, transform 0.08s;
+}
+.muse-action:hover { background: var(--muse-panel); border-color: var(--muse-ink); }
+.muse-action:active { transform: scale(0.985); }
+.muse-action:focus-visible { outline-offset: 2px; }
+.muse-action__icon { color: var(--muse-ink); background: var(--muse-bg); }
+@container muse (min-width: 38rem) {
+  .muse-actionlist { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .muse-action { flex-direction: column; align-items: flex-start; gap: 0.85rem; min-height: 10rem; padding: 1rem; }
+  .muse-action__text { flex: none; }
+  .muse-action__go { align-self: flex-end; margin-block-start: auto; }
+}
+
+/* --- Guided step: a sheet with its question on top */
+.muse-step {
+  width: 100%;
+  padding: 1rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius);
+}
+.muse-step .muse-welcome__question { font-size: 1.25em; letter-spacing: -0.015em; }
+.muse-step .muse-entrylist--panel { padding: 0; border: 0; background: transparent; }
+.muse-step .muse-chip { background: var(--muse-bg); }
+.muse-domainlist { max-width: none; }
+
+/* --- Conversation: the visitor in ink, the guide's answer as a label */
+.muse-log { gap: 1.1rem; padding: 0.9rem 0.75rem; }
+.muse-msg--user {
+  padding: 0.6rem 1rem;
+  color: var(--muse-bg);
+  background: var(--muse-ink);
+  border-color: var(--muse-ink);
+  border-radius: 1.3rem;
+  border-end-end-radius: 6px;
+}
+.muse-msg--assistant {
+  width: 100%;
+  gap: 0.85rem;
+  padding: 1rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius);
+}
+/* The achievement is the label's header band, tinted by its domain (stone when it has none). */
+.muse-ref--neutral.muse-ref--heading { --ref-bg: var(--muse-bg); }
+.muse-ref--heading { background: var(--ref-bg); }
+.muse-msg--assistant > .muse-answer > .muse-answer__entry:first-child { margin: -1rem -1rem 0; }
+.muse-msg--assistant > .muse-answer > .muse-answer__entry:first-child .muse-ref--heading,
+.muse-ai[dir='rtl'] .muse-msg--assistant > .muse-answer > .muse-answer__entry:first-child .muse-ref--heading {
+  padding: 0.95rem 1rem 0.85rem;
+  border-radius: calc(var(--muse-radius) - 1px) calc(var(--muse-radius) - 1px) 0 0;
+}
+/* The ways forward are the label's footer. */
+.muse-msg--assistant > .muse-actions {
+  justify-self: stretch;
+  margin: 0.15rem -1rem -1rem;
+  padding: 0.7rem 1rem;
+  border-block-start: 1px solid var(--muse-line);
+}
+.muse-msg--assistant > .muse-details { justify-self: stretch; }
+.muse-msg--error { border-color: var(--muse-ink); }
+.muse-msg--error .muse-msg__text { padding: 0; border: 0; }
+
+/* --- Achievement cards: inset labels with their domain on the edge */
+.muse-card {
+  margin-block: 0.35rem;
+  background: var(--muse-bg);
+  border: 1px solid var(--muse-line);
+  border-inline-start: 3px solid var(--card-bd, var(--muse-control));
+  border-radius: var(--muse-radius-guide);
+}
+.muse-card--technologies { --card-bd: var(--muse-tech-bd); }
+.muse-card--sante { --card-bd: var(--muse-sante-bd); }
+.muse-card--energie { --card-bd: var(--muse-energie-bd); }
+.muse-card--transport { --card-bd: var(--muse-transport-bd); }
+.muse-card--societe { --card-bd: var(--muse-societe-bd); }
+.muse-card--future-scenario { border-inline-start-style: dashed; }
+.muse-card > summary.muse-entryrow { padding: 0.65rem 0.7rem; }
+.muse-card__body { padding: 0 0.8rem 0.85rem 1.7rem; }
+.muse-card .muse-chip { background: var(--muse-panel); }
+.muse-tl .muse-card { margin: 0; background: transparent; border: 0; border-radius: 0; }
+.muse-tl .muse-card > summary.muse-entryrow { padding: 0.6rem 0.25rem; }
+
+/* --- Composer: speak, write, send — three controls on one line */
+.muse-composer,
+.muse-ai[dir='rtl'] .muse-composer {
+  gap: 0.45rem;
+  margin: 0.5rem 0.75rem 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+.muse-composer:focus-within { outline: none; }
+.muse-input {
+  min-height: 3rem;
+  padding: 0.7rem 1.1rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-control);
+  border-radius: 1.5rem;
+}
+.muse-input:focus-visible { outline: 2px solid var(--muse-ink); outline-offset: 1px; border-color: var(--muse-ink); }
+.muse-composer--listening .muse-input { border-style: dashed; border-color: var(--muse-ink); }
+.muse-mic,
+.muse-send { width: 3rem; height: 3rem; flex: none; }
+.muse-mic { background: var(--muse-panel); border-color: var(--muse-control); }
+.muse-mic:hover:not(:disabled) { border-color: var(--muse-ink); }
+.muse-composer .muse-btn { min-height: 3rem; }
+
+/* --- Settings: each subject on its own plate */
+.muse-panel > .muse-section,
+.muse-panel > .muse-details--advanced,
+.muse-panel > .muse-field {
+  padding: 0.9rem 1rem;
+  background: var(--muse-panel);
+  border: 1px solid var(--muse-line);
+  border-radius: var(--muse-radius);
+}
+.muse-panel > .muse-details--advanced > .muse-section { padding-inline: 0; }
+
+/* --- Launcher: the Guide sign with an invitation */
+.muse-launcher,
+.muse-ai[dir='rtl'] .muse-launcher { gap: 0.7rem; min-height: 3.5rem; padding: 0.5rem 1.05rem 0.5rem 0.55rem; text-align: start; }
+.muse-ai[dir='rtl'] .muse-launcher { padding: 0.5rem 0.55rem 0.5rem 1.05rem; }
+.muse-launcher__text { display: grid; line-height: 1.2; }
+.muse-launcher__name { font-weight: 600; }
+.muse-launcher__hint { font-size: 0.8125em; font-weight: 400; opacity: 0.85; }
+
+/* ------------------------------------------------------------------ Preferences */
+@media (prefers-reduced-motion: reduce) {
+  .muse-ai *,
+  .muse-ai *::before,
+  .muse-ai *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .muse-working__dots span { opacity: 0.6; }
+}
+@media (prefers-contrast: more) {
+  .muse-ai { --muse-line: var(--muse-muted); --muse-control: var(--muse-ink); }
+}
+@media (forced-colors: active) {
+  .muse-mark,
+  .muse-hero,
+  .muse-msg--user,
+  .muse-send,
+  .muse-launcher,
+  .muse-btn--primary { forced-color-adjust: none; color: Canvas; background: CanvasText; }
+  .muse-ref__point,
+  .muse-offline__mark { forced-color-adjust: none; }
+}

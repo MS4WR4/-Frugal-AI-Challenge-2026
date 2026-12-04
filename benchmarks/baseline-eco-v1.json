@@ -1,0 +1,140 @@
+{
+  "generatedAt": "2026-12-04T01:32:00.599Z",
+  "source": "/home/claude/muse-v1-src",
+  "environment": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "logicalCores": 2,
+    "ramGB": 7.8,
+    "os": "linux 6.18.44-fc-v1252 (x64)",
+    "node": "v22.23.5"
+  },
+  "knowledge": {
+    "version": "24ebf9bd",
+    "entries": 38,
+    "bytes": 148157
+  },
+  "dataset": {
+    "file": "tests/benchmarks/benchmark-dataset.json",
+    "questions": 215
+  },
+  "eco": {
+    "all": {
+      "questions": 215,
+      "top1": "150/178",
+      "recallAt5": "172/178",
+      "mrr": 0.917,
+      "intentAccuracy": "94/108",
+      "contextResolution": "13/20",
+      "expectedEvidenceInAnswer": "19/33",
+      "outOfScopeDeclined": "32/34",
+      "sourcesBelongToCitedEntries": "158/158",
+      "answersWithUnsupportedNumbers": "0/158",
+      "hedgedAnswers": 7
+    },
+    "tuning": {
+      "questions": 92,
+      "top1": "73/77",
+      "recallAt5": "76/77",
+      "mrr": 0.947,
+      "intentAccuracy": "12/12",
+      "contextResolution": "4/4",
+      "expectedEvidenceInAnswer": null,
+      "outOfScopeDeclined": "15/15",
+      "sourcesBelongToCitedEntries": "75/75",
+      "answersWithUnsupportedNumbers": "0/75",
+      "hedgedAnswers": 5
+    },
+    "holdout": {
+      "questions": 95,
+      "top1": "59/77",
+      "recallAt5": "74/77",
+      "mrr": 0.907,
+      "intentAccuracy": "62/74",
+      "contextResolution": "7/12",
+      "expectedEvidenceInAnswer": "13/25",
+      "outOfScopeDeclined": "14/15",
+      "sourcesBelongToCitedEntries": "63/63",
+      "answersWithUnsupportedNumbers": "0/63",
+      "hedgedAnswers": 2
+    },
+    "blind": {
+      "questions": 28,
+      "top1": "18/24",
+      "recallAt5": "22/24",
+      "mrr": 0.854,
+      "intentAccuracy": "20/22",
+      "contextResolution": "2/4",
+      "expectedEvidenceInAnswer": "6/8",
+      "outOfScopeDeclined": "3/4",
+      "sourcesBelongToCitedEntries": "20/20",
+      "answersWithUnsupportedNumbers": "0/20",
+      "hedgedAnswers": 0
+    },
+    "holdoutTop1ByKind": {
+      "factual": "9/10",
+      "definition": "6/6",
+      "explanation": "4/4",
+      "paraphrase": "3/6",
+      "synonym": "2/4",
+      "misspelling": "4/5",
+      "morphology": "3/3",
+      "abbreviation": "4/4",
+      "year": "2/2",
+      "timeline": "1/5",
+      "comparison": "4/4",
+      "recommendation": "2/3",
+      "navigation": "2/2",
+      "followup": "5/9",
+      "contextual": "2/2",
+      "hassaniya": "3/3",
+      "future": "3/4",
+      "negation": "0/1",
+      "greeting": "0/2",
+      "out-of-scope": "14/15"
+    },
+    "latencyMs": {
+      "median": 0.51,
+      "p95": 2.45,
+      "max": 5.63
+    },
+    "misses": {
+      "tuning": [
+        "q13",
+        "h02",
+        "h09",
+        "h23"
+      ],
+      "holdout": [
+        "n02",
+        "n21",
+        "n23",
+        "n26",
+        "n27",
+        "n28",
+        "n31",
+        "n45",
+        "n46",
+        "n47",
+        "n48",
+        "n55",
+        "n61",
+        "n62",
+        "n63",
+        "n65",
+        "n75",
+        "n78",
+        "n93"
+      ],
+      "blind": [
+        "b11",
+        "b14",
+        "b15",
+        "b17",
+        "b20",
+        "b21",
+        "b26"
+      ]
+    }
+  },
+  "smart": "not run (set MUSE_MODEL_PATH or MUSE_SMART=1)"
+}

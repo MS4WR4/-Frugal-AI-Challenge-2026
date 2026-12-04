@@ -1,0 +1,84 @@
+/*
+ * Styles of the demo host page only (not part of the module).
+ * The host provides the official tokens of the Musée de l'Humanité at its root, exactly as the
+ * real museum application does; the module inherits them.
+ */
+@font-face {
+  /* Inter variable (latin), SIL Open Font License 1.1 — see fonts/OFL.txt. Served locally. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('./fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root {
+  --museum-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Arabic', sans-serif;
+  --museum-bg: #f7f6f2;
+  --museum-ink: #1b1b1a;
+  --museum-muted: #55554f;
+  --museum-panel: #ffffff;
+  --museum-line: #d9d8d2;
+  --museum-future-hatch: rgba(0, 0, 0, 0.06);
+  --museum-time-bd: #c81e1e;
+  --museum-time-bg: rgba(200, 30, 30, 0.06);
+  --museum-time-text: #9b1515;
+  --tech-bd: #2f5d8c;
+  --tech-bg: #e8f0f7;
+  --sante-bd: #b84a5e;
+  --sante-bg: #f8e8eb;
+  --energie-bd: #c47a12;
+  --energie-bg: #f8eed9;
+  --transport-bd: #1f7a6b;
+  --transport-bg: #e4f3ef;
+  --societe-bd: #6b5a3e;
+  --societe-bg: #f1ebe0;
+  --challenge-bg: #fff3e0;
+  --challenge-bd: #b45309;
+  --challenge-muted: #7a3a05;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --museum-bg: #141413;
+  --museum-ink: #f1f0ea;
+  --museum-muted: #b5b4ac;
+  --museum-panel: #1e1e1c;
+  --museum-line: #3a3a37;
+  --museum-future-hatch: rgba(255, 255, 255, 0.07);
+  --museum-time-bd: #f26b6b;
+  --museum-time-bg: rgba(242, 107, 107, 0.1);
+  --museum-time-text: #ffb4b4;
+  --tech-bg: #152432;
+  --sante-bg: #2a151a;
+  --energie-bg: #2a2110;
+  --transport-bg: #123028;
+  --societe-bg: #241f16;
+  --challenge-bg: #3a2a14;
+  --challenge-bd: #f0a04b;
+  --challenge-muted: #ffd7a6;
+  color-scheme: dark;
+}
+body { margin: 0; font-family: var(--museum-font); background: var(--museum-bg); color: var(--museum-ink); }
+.demo { max-width: 76rem; margin: 0 auto; padding: 1rem 1rem 5.5rem; }
+.demo__header { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.5rem 1.5rem; margin-bottom: 1rem; }
+.demo__header div { flex: 1 1 24rem; }
+.demo__header h1 { font-size: 1.25rem; font-weight: 600; margin: 0 0 0.25rem; }
+.demo__header p { margin: 0; max-width: 60rem; color: var(--museum-muted); }
+.demo__theme { font: inherit; font-weight: 500; min-height: 2.75rem; padding: 0.3rem 1rem; color: var(--museum-ink); background: var(--museum-panel); border: 1px solid var(--museum-muted); border-radius: 999px; cursor: pointer; }
+.demo__main { display: grid; grid-template-columns: 17rem 1fr; gap: 1rem; align-items: start; }
+.demo__host { background: var(--museum-panel); border: 1px solid var(--museum-line); border-radius: 14px; padding: 0.85rem; display: grid; gap: 0.5rem; }
+.demo__host h2 { font-size: 1rem; font-weight: 600; margin: 0; }
+.demo__host label, .demo__host p { font-size: 0.875rem; font-weight: 500; margin: 0; }
+.demo__host select { min-height: 2.75rem; font: inherit; color: var(--museum-ink); background: var(--museum-panel); border: 1px solid var(--museum-muted); border-radius: 999px; padding-inline: 0.8rem; }
+.demo__host ul { list-style: none; margin: 0; padding: 0; max-height: 20rem; overflow-y: auto; display: grid; gap: 2px; }
+.demo__host li button { width: 100%; text-align: start; font: inherit; font-size: 0.875rem; padding: 0.45rem 0.5rem; min-height: 2.75rem; color: inherit; background: transparent; border: 1px solid transparent; border-bottom-color: var(--museum-line); border-radius: 8px; cursor: pointer; }
+.demo__host li button[aria-pressed='true'] { border: 2px solid var(--museum-ink); font-weight: 600; }
+.demo__host li button:focus-visible, .demo__host select:focus-visible, .demo__theme:focus-visible { outline: 2px solid var(--museum-ink); outline-offset: 2px; }
+.demo__host li button span { font-variant-numeric: tabular-nums; font-weight: 600; }
+.demo__log { font-family: ui-monospace, Consolas, monospace; font-weight: 400 !important; overflow-wrap: anywhere; color: var(--museum-muted); }
+.demo__assistant { height: min(46rem, calc(100dvh - 9rem)); min-height: 30rem; }
+@media (max-width: 52rem) {
+  .demo__main { grid-template-columns: 1fr; }
+  .demo__host ul { max-height: 9rem; }
+  .demo__assistant { height: 40rem; }
+}
