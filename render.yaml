@@ -1,0 +1,39 @@
+services:
+  - type: web
+    runtime: static
+    name: muse-ai-humanite
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_VERSION
+        value: 24.13.1
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+    routes:
+      # Keep the browser on this origin; Vercel runs the secret-bearing gateway.
+      - type: rewrite
+        source: /api/ai/*
+        destination: https://muse-ai-humanite.vercel.app/api/ai/*
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache
+      - path: /api/ai/*
+        name: Cache-Control
+        value: no-store
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

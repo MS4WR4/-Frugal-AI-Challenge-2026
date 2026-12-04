@@ -923,6 +923,21 @@ button.muse-entryrow:hover:not(:disabled) .muse-ref__title { text-decoration: un
 .muse-step .muse-entrylist--panel { padding: 0; border: 0; background: transparent; }
 .muse-step .muse-chip { background: var(--muse-bg); }
 .muse-domainlist { max-width: none; }
+.muse-catalogue__label { font-weight: 600; }
+.muse-catalogue__search {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.9rem;
+  color: var(--muse-ink);
+  background: var(--muse-bg);
+  border: 1px solid var(--muse-control);
+  border-radius: 999px;
+}
+.muse-catalogue__search:focus-visible { border-color: var(--muse-ink); }
+.muse-catalogue__count { font-size: 0.875em; color: var(--muse-muted); }
+.muse-catalogue__list { width: 100%; }
+.muse-conversation__return { flex: none; padding: 0.3rem 0.75rem 0; }
+.muse-conversation__return .muse-btn { min-height: 2.5rem; }
 
 /* --- Conversation: the visitor in ink, the guide's answer as a label */
 .muse-log { gap: 1.1rem; padding: 0.9rem 0.75rem; }

@@ -196,7 +196,7 @@ The guide is laid out as a museum kiosk, not as a chat window:
 |---|---|
 | Frame | a slim bar on top (mark, name, language, settings, close); **one status plate at the bottom**, under the question field, for offline availability and real activity |
 | Welcome | an **ink plate** (the Guide identity: ink surface, background-coloured text, 14 px) with the greeting; under it three action panels — rows on a phone, three tiles from 38 rem |
-| Guided step | a white sheet with its question, real options and a way back |
+| Guided step | a white sheet with its question, real options and a way back; the achievement step searches the full local catalogue by title, description or year |
 | Visitor | their words in an **ink pill**, right-aligned |
 | Answer | one **exhibit label** per answer: a white panel whose header band is the achievement (year numeral, title, domain, status) tinted with the domain's official background; body; folded « Voir aussi » and « Sources »; the ways forward as its footer |
 | Achievement in a list | an inset stone label with its **domain on the edge** (3 px, solid — dashed when imagined) that opens |
@@ -219,7 +219,8 @@ not three.
      domains the loaded knowledge really contains, in their own colours, with their number of
      achievements, plus « Tout le musée ». Without domain metadata the step is skipped.
    - **Comprendre un exploit** → explains the achievement the museum says the visitor is
-     looking at; otherwise offers five real achievements to choose from.
+     looking at; otherwise offers five real achievements, a local search across all records,
+     and an explicit control to browse the complete catalogue.
    - **Guider ma visite** → « Qu’est-ce qui vous intéresse ? »: the museum's own exhibitions
      as interests, « Je ne sais pas encore », or free text in the field. The answer states the
      interest it follows, describes each suggestion in a sentence and offers the exhibition.
@@ -228,7 +229,8 @@ not three.
    latest answer, at most four actions: « Voir cet exploit », « Expliquer simplement »,
    « En savoir plus », « Écouter ».
 4. **Continue**: every achievement in a list or timeline is a card that opens — the museum's
-   short description, its first source, « Expliquer cet exploit », « Voir cet exploit ».
+   short description, its first source, « Expliquer cet exploit », « Voir cet exploit ». A direct
+   « Nouvelle conversation » action returns to the guided welcome after an answer.
 
 With an achievement in view, its questions come first: « Expliquez-moi cet exploit. »,
 « Pourquoi cet exploit est-il important ? », « Quels exploits sont liés à celui-ci ? »,

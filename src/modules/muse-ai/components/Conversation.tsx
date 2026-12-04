@@ -1,6 +1,7 @@
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { isSafeHttpUrl, pickText } from '../adapters/museumAdapter';
 import { tpl } from '../core/engines/eco/templates';
+import { normalizeForSearch } from '../core/nlp/normalize';
 import { useMuseAI } from '../hooks/useMuseAI';
 import { useVoice } from '../hooks/useVoice';
 import { htmlLang, isRtl } from '../i18n';
@@ -151,6 +152,9 @@ const Welcome: React.FC<{ here?: MuseumAchievement }> = ({ here }) => {
   const { t, language, ask, knowledge, context, welcome, categoryLabel } = useMuseAI();
   const [step, setStep] = useState<GuideStep | null>(null);
   const [cameFrom, setCameFrom] = useState<GuideStep | null>(null);
+  const [catalogueQuery, setCatalogueQuery] = useState('');
+  const [showCatalogue, setShowCatalogue] = useState(false);
+  const catalogueId = useId();
   const rootRef = useRef<HTMLDivElement | null>(null);
 
   // Keyboard and screen-reader users follow the step: focus goes to its question, then back to
@@ -183,6 +187,13 @@ const Welcome: React.FC<{ here?: MuseumAchievement }> = ({ here }) => {
     const spread = all.filter((_, index) => index % size === Math.floor(size / 2));
     return [...new Set([...local, ...spread])].slice(0, 5);
   }, [knowledge, context.currentExhibitionId, context.currentDomain]);
+  const matchingAchievements = useMemo(() => {
+    const query = normalizeForSearch(catalogueQuery);
+    if (!query) return showCatalogue ? knowledge.achievements : candidates;
+    return knowledge.achievements.filter((achievement) =>
+      normalizeForSearch(`${achievement.year} ${pickText(achievement.title, language)} ${pickText(achievement.simpleDescription, language)}`).includes(query),
+    );
+  }, [catalogueQuery, showCatalogue, knowledge, candidates, language]);
 
   const back = (
     <button type="button" className="muse-btn muse-btn--quiet muse-step__back" onClick={close}>
@@ -224,8 +235,21 @@ const Welcome: React.FC<{ here?: MuseumAchievement }> = ({ here }) => {
         <h3 className="muse-welcome__question" tabIndex={-1}>
           {t('picker.understand')}
         </h3>
-        <ul className="muse-entrylist muse-entrylist--panel">
-          {candidates.map((a) => (
+        <label className="muse-catalogue__label" htmlFor={catalogueId}>{t('picker.search')}</label>
+        <input
+          id={catalogueId}
+          className="muse-catalogue__search"
+          type="search"
+          value={catalogueQuery}
+          onChange={(event) => setCatalogueQuery(event.target.value)}
+          placeholder={t('picker.searchPlaceholder')}
+          autoComplete="off"
+        />
+        <p className="muse-catalogue__count" role="status">
+          {t('picker.count', { count: matchingAchievements.length })}
+        </p>
+        <ul className="muse-entrylist muse-entrylist--panel muse-catalogue__list">
+          {matchingAchievements.map((a) => (
             <li key={a.id}>
               <button type="button" className="muse-entryrow" onClick={() => void ask(t('welcome.q.explain'), { achievementId: a.id })}>
                 <EntryReference entry={toRef(a, language)} />
@@ -233,6 +257,12 @@ const Welcome: React.FC<{ here?: MuseumAchievement }> = ({ here }) => {
             </li>
           ))}
         </ul>
+        {matchingAchievements.length === 0 && <p className="muse-step__hint">{t('picker.noResults')}</p>}
+        {!catalogueQuery && knowledge.achievements.length > candidates.length && (
+          <button type="button" className="muse-btn muse-btn--quiet" aria-expanded={showCatalogue} onClick={() => setShowCatalogue(!showCatalogue)}>
+            {t(showCatalogue ? 'picker.showLess' : 'picker.showAll')}
+          </button>
+        )}
         {back}
       </div>
     );
@@ -346,7 +376,7 @@ const ContextStrip: React.FC<{ here: MuseumAchievement }> = ({ here }) => {
 
 /** Conversation view: welcome, messages, follow-ups and the question composer. */
 export const Conversation: React.FC<{ autoFocus?: boolean }> = ({ autoFocus = false }) => {
-  const { t, language, messages, isProcessing, activity, setVoiceActivity, ask, cancel, knowledge, context, privacy, updatePrivacy, voiceRate, lastNavigation } = useMuseAI();
+  const { t, language, messages, isProcessing, activity, setVoiceActivity, ask, cancel, clearConversation, knowledge, context, privacy, updatePrivacy, voiceRate, lastNavigation } = useMuseAI();
   const voice = useVoice(language, privacy.speechConsent, voiceRate === 'slow' ? 0.8 : 1);
   const [input, setInput] = useState('');
   const [askConsent, setAskConsent] = useState(false);
@@ -405,6 +435,14 @@ export const Conversation: React.FC<{ autoFocus?: boolean }> = ({ autoFocus = fa
 
   return (
     <div className="muse-conversation">
+      {messages.length > 0 && !isProcessing && (
+        <div className="muse-conversation__return">
+          <button type="button" className="muse-btn muse-btn--quiet" onClick={() => void clearConversation()}>
+            <Icon name="back" size={16} />
+            <span>{t('chat.new')}</span>
+          </button>
+        </div>
+      )}
       <div className="muse-log" ref={logRef} role="log" aria-live="polite" aria-relevant="additions" tabIndex={0} aria-label={t('chat.assistant')}>
         {messages.length === 0 ? (
           <Welcome here={here} />

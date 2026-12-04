@@ -69,6 +69,10 @@ Chaque exploit cité affiche son année, son domaine et son statut (« Exploit h
 « Scénario imaginé pour 2040 », en tirets et hachures). Le vocabulaire est celui d'un visiteur :
 « Guide hors connexion », « Recherche avancée », « Assistance en ligne ».
 
+Le parcours « Comprendre un exploit » propose des fiches du musée et permet de rechercher
+localement dans tout le catalogue, par nom, sujet ou année. Après une réponse, « Nouvelle
+conversation » ramène directement aux trois parcours guidés.
+
 Un seul composant, monté en mode flottant ou intégré (page, panneau d'exposition, fiche), avec
 un état partagé. Détails : [docs/DESIGN-SYSTEM.md](docs/DESIGN-SYSTEM.md).
 

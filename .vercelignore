@@ -1,0 +1,8 @@
+.codex/
+.playwright-cli/
+_*.tar.gz
+deliverables/
+docs/screenshots/
+test-results/
+playwright-report/
+.env*
